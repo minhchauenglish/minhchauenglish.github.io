@@ -1,0 +1,2085 @@
+[
+  {
+    "id": "hero-world-map",
+    "titleVi": "Bản đồ Thế giới Học tập 360",
+    "titleEn": "World Map Learning Archipelago",
+    "category": "Hero & World",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/hero_world_map_1797045723446.jpg",
+    "promptSuggestion": "Storybook 2D gouache learning islands archipelago pastel palette",
+    "reusedIn": [
+      "HomeMap",
+      "MemoryIsland"
+    ]
+  },
+  {
+    "id": "mimi-mascot-welcome",
+    "titleVi": "Nhân vật Thỏ Mimi Chào đón",
+    "titleEn": "Mimi Rabbit Mascot",
+    "category": "Mascot",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/mimi_mascot_welcome_1797045724175.jpg",
+    "promptSuggestion": "White rabbit Mimi wearing mint scarf holding storybook",
+    "reusedIn": [
+      "HomeHero",
+      "ParentsAcademy",
+      "DailyJourney"
+    ]
+  },
+  {
+    "id": "island-vietnamese-kingdom",
+    "titleVi": "Vương quốc Đọc sớm Tiếng Việt",
+    "titleEn": "Vietnamese Reading Kingdom",
+    "category": "Module Cover",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/island_vietnamese_kingdom_1797045724085.jpg",
+    "promptSuggestion": "Reading pavilion beside lotus pond with warm paper lanterns",
+    "reusedIn": [
+      "VietnameseKingdom",
+      "StoryLibrary"
+    ]
+  },
+  {
+    "id": "island-english-phonics",
+    "titleVi": "Xứ Sở Đọc Tiếng Anh",
+    "titleEn": "English Reading Land",
+    "category": "Module Cover",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/island_english_phonics_1797045725955.jpg",
+    "promptSuggestion": "Sunlit woodland treehouse library with friendly songbirds",
+    "reusedIn": [
+      "EnglishLand"
+    ]
+  },
+  {
+    "id": "world-phonics-forest",
+    "titleVi": "Rừng Ngữ Âm Phonics",
+    "titleEn": "Phonics Forest",
+    "category": "Module Cover",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/world_phonics_forest_1797749829983.jpg",
+    "promptSuggestion": "Enchanted sunlit pastel forest clearing with wooden stepping stones and friendly songbirds",
+    "reusedIn": [
+      "PhonicsForest",
+      "WorldMapHome"
+    ]
+  },
+  {
+    "id": "island-math-logic",
+    "titleVi": "Vương Quốc Toán Học",
+    "titleEn": "Math Kingdom",
+    "category": "Module Cover",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/island_math_logic_1797045726277.jpg",
+    "promptSuggestion": "Sunny valley with pastel wooden abacus and geometric stepping stones",
+    "reusedIn": [
+      "MathKingdom"
+    ]
+  },
+  {
+    "id": "world-encyclopedia-globe",
+    "titleVi": "Thế Giới Bách Khoa Song Ngữ",
+    "titleEn": "Encyclopedia World",
+    "category": "Module Cover",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/world_encyclopedia_globe_1797749831831.jpg",
+    "promptSuggestion": "Storybook hilltop discovery observatory with pastel globe, telescope, butterflies and flowers",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "WorldMapHome"
+    ]
+  },
+  {
+    "id": "world-logic-puzzle-island",
+    "titleVi": "Đảo Tư Duy & Xếp Hình",
+    "titleEn": "Logic & Puzzle Island",
+    "category": "Module Cover",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/world_logic_puzzle_island_1797749831032.jpg",
+    "promptSuggestion": "Floating pastel meadow island with colorful wooden Tangram puzzle blocks and toy train",
+    "reusedIn": [
+      "LogicIsland",
+      "WorldMapHome"
+    ]
+  },
+  {
+    "id": "world-art-garden",
+    "titleVi": "Khu Vườn Sáng Tạo",
+    "titleEn": "Creative Art Garden",
+    "category": "Module Cover",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/world_art_garden_1797749832647.jpg",
+    "promptSuggestion": "Sunlit botanical creative garden with wooden easel, watercolor paint palette, and pastel flowers",
+    "reusedIn": [
+      "ArtGarden",
+      "WorldMapHome"
+    ]
+  },
+  {
+    "id": "world-music-ocean",
+    "titleVi": "Đại Dương Âm Nhạc",
+    "titleEn": "Music & Sound Ocean",
+    "category": "Module Cover",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/world_music_ocean_1797749831568.jpg",
+    "promptSuggestion": "Gentle pastel turquoise cove with wooden rainbow xylophone, friendly dolphin and musical shells",
+    "reusedIn": [
+      "MusicOcean",
+      "WorldMapHome"
+    ]
+  },
+  {
+    "id": "world-eq-heart-village",
+    "titleVi": "Cảm Xúc & Kỹ Năng Sống",
+    "titleEn": "EQ & Life Skills",
+    "category": "Module Cover",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/world_eq_heart_village_1797749833037.jpg",
+    "promptSuggestion": "Warm pastel meadow village where cute animal friends share fruit picnic under a gentle rainbow",
+    "reusedIn": [
+      "EqLifeSkills",
+      "WorldMapHome"
+    ]
+  },
+  {
+    "id": "story-moon-garden",
+    "titleVi": "Minh họa Truyện Vườn Ánh Trăng",
+    "titleEn": "Moon Garden Storybook Scene",
+    "category": "Story Illustration",
+    "assetType": "generated-jpg",
+    "path": "/illustrations/story_moon_garden_1797045726630.jpg",
+    "promptSuggestion": "Little white rabbit and baby owl watching fireflies under crescent moon",
+    "reusedIn": [
+      "VietnameseStories",
+      "EnglishStories"
+    ]
+  },
+  {
+    "id": "fam-mom",
+    "titleVi": "Mẹ",
+    "titleEn": "Mother",
+    "category": "Gia đình",
+    "assetType": "master-svg",
+    "path": "svg://master/family-mom",
+    "promptSuggestion": "2D children's book gouache illustration of Mother (Mẹ) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "fam-dad",
+    "titleVi": "Bố",
+    "titleEn": "Father",
+    "category": "Gia đình",
+    "assetType": "master-svg",
+    "path": "svg://master/family-dad",
+    "promptSuggestion": "2D children's book gouache illustration of Father (Bố) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "fam-grandma",
+    "titleVi": "Bà",
+    "titleEn": "Grandmother",
+    "category": "Gia đình",
+    "assetType": "master-svg",
+    "path": "svg://master/family-grandma",
+    "promptSuggestion": "2D children's book gouache illustration of Grandmother (Bà) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "fam-baby",
+    "titleVi": "Em bé",
+    "titleEn": "Baby",
+    "category": "Gia đình",
+    "assetType": "master-svg",
+    "path": "svg://master/family-baby",
+    "promptSuggestion": "2D children's book gouache illustration of Baby (Em bé) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "body-eye",
+    "titleVi": "Đôi mắt",
+    "titleEn": "Eyes",
+    "category": "Cơ thể người",
+    "assetType": "master-svg",
+    "path": "svg://master/body-eye",
+    "promptSuggestion": "2D children's book gouache illustration of Eyes (Đôi mắt) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "body-ear",
+    "titleVi": "Đôi tai",
+    "titleEn": "Ears",
+    "category": "Cơ thể người",
+    "assetType": "master-svg",
+    "path": "svg://master/body-ear",
+    "promptSuggestion": "2D children's book gouache illustration of Ears (Đôi tai) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "body-hand",
+    "titleVi": "Bàn tay",
+    "titleEn": "Hand",
+    "category": "Cơ thể người",
+    "assetType": "master-svg",
+    "path": "svg://master/body-hand",
+    "promptSuggestion": "2D children's book gouache illustration of Hand (Bàn tay) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "body-heart",
+    "titleVi": "Trái tim",
+    "titleEn": "Heart",
+    "category": "Cơ thể người",
+    "assetType": "master-svg",
+    "path": "svg://master/body-heart",
+    "promptSuggestion": "2D children's book gouache illustration of Heart (Trái tim) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "obj-book",
+    "titleVi": "Quyển sách",
+    "titleEn": "Book",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "svg://master/obj-book",
+    "promptSuggestion": "2D children's book gouache illustration of Book (Quyển sách) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "obj-clock",
+    "titleVi": "Đồng hồ",
+    "titleEn": "Clock",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "svg://master/obj-clock",
+    "promptSuggestion": "2D children's book gouache illustration of Clock (Đồng hồ) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "obj-lamp",
+    "titleVi": "Đèn học",
+    "titleEn": "Lamp",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "svg://master/obj-lamp",
+    "promptSuggestion": "2D children's book gouache illustration of Lamp (Đèn học) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "obj-umbrella",
+    "titleVi": "Chiếc ô",
+    "titleEn": "Umbrella",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "svg://master/obj-umbrella",
+    "promptSuggestion": "2D children's book gouache illustration of Umbrella (Chiếc ô) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "col-red",
+    "titleVi": "Màu đỏ",
+    "titleEn": "Red",
+    "category": "Màu sắc",
+    "assetType": "master-svg",
+    "path": "svg://master/color-red",
+    "promptSuggestion": "2D children's book gouache illustration of Red (Màu đỏ) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "col-blue",
+    "titleVi": "Màu xanh dương",
+    "titleEn": "Blue",
+    "category": "Màu sắc",
+    "assetType": "master-svg",
+    "path": "svg://master/color-blue",
+    "promptSuggestion": "2D children's book gouache illustration of Blue (Màu xanh dương) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "col-yellow",
+    "titleVi": "Màu vàng",
+    "titleEn": "Yellow",
+    "category": "Màu sắc",
+    "assetType": "master-svg",
+    "path": "svg://master/color-yellow",
+    "promptSuggestion": "2D children's book gouache illustration of Yellow (Màu vàng) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "col-green",
+    "titleVi": "Màu xanh lá",
+    "titleEn": "Green",
+    "category": "Màu sắc",
+    "assetType": "master-svg",
+    "path": "svg://master/color-green",
+    "promptSuggestion": "2D children's book gouache illustration of Green (Màu xanh lá) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "shp-circle",
+    "titleVi": "Hình tròn",
+    "titleEn": "Circle",
+    "category": "Hình dạng",
+    "assetType": "master-svg",
+    "path": "svg://master/shape-circle",
+    "promptSuggestion": "2D children's book gouache illustration of Circle (Hình tròn) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "shp-square",
+    "titleVi": "Hình vuông",
+    "titleEn": "Square",
+    "category": "Hình dạng",
+    "assetType": "master-svg",
+    "path": "svg://master/shape-square",
+    "promptSuggestion": "2D children's book gouache illustration of Square (Hình vuông) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "shp-triangle",
+    "titleVi": "Hình tam giác",
+    "titleEn": "Triangle",
+    "category": "Hình dạng",
+    "assetType": "master-svg",
+    "path": "svg://master/shape-triangle",
+    "promptSuggestion": "2D children's book gouache illustration of Triangle (Hình tam giác) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "shp-star",
+    "titleVi": "Ngôi sao",
+    "titleEn": "Star",
+    "category": "Hình dạng",
+    "assetType": "master-svg",
+    "path": "svg://master/shape-star",
+    "promptSuggestion": "2D children's book gouache illustration of Star (Ngôi sao) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "num-one",
+    "titleVi": "Số một",
+    "titleEn": "One",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "svg://master/number-1",
+    "promptSuggestion": "2D children's book gouache illustration of One (Số một) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "num-two",
+    "titleVi": "Số hai",
+    "titleEn": "Two",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "svg://master/number-2",
+    "promptSuggestion": "2D children's book gouache illustration of Two (Số hai) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "num-five",
+    "titleVi": "Số năm",
+    "titleEn": "Five",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "svg://master/number-5",
+    "promptSuggestion": "2D children's book gouache illustration of Five (Số năm) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "num-ten",
+    "titleVi": "Số mười",
+    "titleEn": "Ten",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "svg://master/number-10",
+    "promptSuggestion": "2D children's book gouache illustration of Ten (Số mười) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "pet-cat",
+    "titleVi": "Con mèo",
+    "titleEn": "Cat",
+    "category": "Động vật nuôi",
+    "assetType": "master-svg",
+    "path": "svg://master/animal-cat",
+    "promptSuggestion": "2D children's book gouache illustration of Cat (Con mèo) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "pet-dog",
+    "titleVi": "Con chó",
+    "titleEn": "Dog",
+    "category": "Động vật nuôi",
+    "assetType": "master-svg",
+    "path": "svg://master/animal-dog",
+    "promptSuggestion": "2D children's book gouache illustration of Dog (Con chó) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "pet-rabbit",
+    "titleVi": "Con thỏ",
+    "titleEn": "Rabbit",
+    "category": "Động vật nuôi",
+    "assetType": "master-svg",
+    "path": "svg://master/animal-rabbit",
+    "promptSuggestion": "2D children's book gouache illustration of Rabbit (Con thỏ) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "pet-duck",
+    "titleVi": "Con vịt",
+    "titleEn": "Duck",
+    "category": "Động vật nuôi",
+    "assetType": "master-svg",
+    "path": "svg://master/animal-duck",
+    "promptSuggestion": "2D children's book gouache illustration of Duck (Con vịt) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "wild-elephant",
+    "titleVi": "Con voi",
+    "titleEn": "Elephant",
+    "category": "Động vật hoang dã",
+    "assetType": "master-svg",
+    "path": "svg://master/animal-elephant",
+    "promptSuggestion": "2D children's book gouache illustration of Elephant (Con voi) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "wild-lion",
+    "titleVi": "Sư tử",
+    "titleEn": "Lion",
+    "category": "Động vật hoang dã",
+    "assetType": "master-svg",
+    "path": "svg://master/animal-lion",
+    "promptSuggestion": "2D children's book gouache illustration of Lion (Sư tử) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "wild-giraffe",
+    "titleVi": "Hươu cao cổ",
+    "titleEn": "Giraffe",
+    "category": "Động vật hoang dã",
+    "assetType": "master-svg",
+    "path": "svg://master/animal-giraffe",
+    "promptSuggestion": "2D children's book gouache illustration of Giraffe (Hươu cao cổ) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "wild-panda",
+    "titleVi": "Gấu trúc",
+    "titleEn": "Panda",
+    "category": "Động vật hoang dã",
+    "assetType": "master-svg",
+    "path": "svg://master/animal-panda",
+    "promptSuggestion": "2D children's book gouache illustration of Panda (Gấu trúc) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "bird-owl",
+    "titleVi": "Chim cú mèo",
+    "titleEn": "Owl",
+    "category": "Chim",
+    "assetType": "master-svg",
+    "path": "svg://master/bird-owl",
+    "promptSuggestion": "2D children's book gouache illustration of Owl (Chim cú mèo) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "bird-penguin",
+    "titleVi": "Chim cánh cụt",
+    "titleEn": "Penguin",
+    "category": "Chim",
+    "assetType": "master-svg",
+    "path": "svg://master/bird-penguin",
+    "promptSuggestion": "2D children's book gouache illustration of Penguin (Chim cánh cụt) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "bird-robin",
+    "titleVi": "Chim sơn ca",
+    "titleEn": "Songbird",
+    "category": "Chim",
+    "assetType": "master-svg",
+    "path": "svg://master/bird-robin",
+    "promptSuggestion": "2D children's book gouache illustration of Songbird (Chim sơn ca) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "ins-butterfly",
+    "titleVi": "Con bướm",
+    "titleEn": "Butterfly",
+    "category": "Côn trùng",
+    "assetType": "master-svg",
+    "path": "svg://master/insect-butterfly",
+    "promptSuggestion": "2D children's book gouache illustration of Butterfly (Con bướm) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "ins-bee",
+    "titleVi": "Con ong",
+    "titleEn": "Bee",
+    "category": "Côn trùng",
+    "assetType": "master-svg",
+    "path": "svg://master/insect-bee",
+    "promptSuggestion": "2D children's book gouache illustration of Bee (Con ong) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "ins-ladybug",
+    "titleVi": "Bọ rùa",
+    "titleEn": "Ladybug",
+    "category": "Côn trùng",
+    "assetType": "master-svg",
+    "path": "svg://master/insect-ladybug",
+    "promptSuggestion": "2D children's book gouache illustration of Ladybug (Bọ rùa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sea-whale",
+    "titleVi": "Cá voi",
+    "titleEn": "Whale",
+    "category": "Sinh vật biển",
+    "assetType": "master-svg",
+    "path": "svg://master/sea-whale",
+    "promptSuggestion": "2D children's book gouache illustration of Whale (Cá voi) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sea-dolphin",
+    "titleVi": "Cá heo",
+    "titleEn": "Dolphin",
+    "category": "Sinh vật biển",
+    "assetType": "master-svg",
+    "path": "svg://master/sea-dolphin",
+    "promptSuggestion": "2D children's book gouache illustration of Dolphin (Cá heo) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sea-octopus",
+    "titleVi": "Bạch tuộc",
+    "titleEn": "Octopus",
+    "category": "Sinh vật biển",
+    "assetType": "master-svg",
+    "path": "svg://master/sea-octopus",
+    "promptSuggestion": "2D children's book gouache illustration of Octopus (Bạch tuộc) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "dino-trex",
+    "titleVi": "Khủng long bạo chúa",
+    "titleEn": "Tyrannosaurus Rex",
+    "category": "Khủng long",
+    "assetType": "master-svg",
+    "path": "svg://master/dino-trex",
+    "promptSuggestion": "2D children's book gouache illustration of Tyrannosaurus Rex (Khủng long bạo chúa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "dino-triceratops",
+    "titleVi": "Khủng long ba sừng",
+    "titleEn": "Triceratops",
+    "category": "Khủng long",
+    "assetType": "master-svg",
+    "path": "svg://master/dino-triceratops",
+    "promptSuggestion": "2D children's book gouache illustration of Triceratops (Khủng long ba sừng) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "dino-brachio",
+    "titleVi": "Khủng long cổ dài",
+    "titleEn": "Brachiosaurus",
+    "category": "Khủng long",
+    "assetType": "master-svg",
+    "path": "svg://master/dino-brachio",
+    "promptSuggestion": "2D children's book gouache illustration of Brachiosaurus (Khủng long cổ dài) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "fru-apple",
+    "titleVi": "Quả táo",
+    "titleEn": "Apple",
+    "category": "Trái cây",
+    "assetType": "master-svg",
+    "path": "svg://master/fruit-apple",
+    "promptSuggestion": "2D children's book gouache illustration of Apple (Quả táo) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "fru-banana",
+    "titleVi": "Quả chuối",
+    "titleEn": "Banana",
+    "category": "Trái cây",
+    "assetType": "master-svg",
+    "path": "svg://master/fruit-banana",
+    "promptSuggestion": "2D children's book gouache illustration of Banana (Quả chuối) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "fru-watermelon",
+    "titleVi": "Quả dưa hấu",
+    "titleEn": "Watermelon",
+    "category": "Trái cây",
+    "assetType": "master-svg",
+    "path": "svg://master/fruit-watermelon",
+    "promptSuggestion": "2D children's book gouache illustration of Watermelon (Quả dưa hấu) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "fru-mango",
+    "titleVi": "Quả xoài",
+    "titleEn": "Mango",
+    "category": "Trái cây",
+    "assetType": "master-svg",
+    "path": "svg://master/fruit-mango",
+    "promptSuggestion": "2D children's book gouache illustration of Mango (Quả xoài) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "veg-carrot",
+    "titleVi": "Củ cà rốt",
+    "titleEn": "Carrot",
+    "category": "Rau củ",
+    "assetType": "master-svg",
+    "path": "svg://master/veg-carrot",
+    "promptSuggestion": "2D children's book gouache illustration of Carrot (Củ cà rốt) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "veg-broccoli",
+    "titleVi": "Bông cải xanh",
+    "titleEn": "Broccoli",
+    "category": "Rau củ",
+    "assetType": "master-svg",
+    "path": "svg://master/veg-broccoli",
+    "promptSuggestion": "2D children's book gouache illustration of Broccoli (Bông cải xanh) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "veg-tomato",
+    "titleVi": "Quả cà chua",
+    "titleEn": "Tomato",
+    "category": "Rau củ",
+    "assetType": "master-svg",
+    "path": "svg://master/veg-tomato",
+    "promptSuggestion": "2D children's book gouache illustration of Tomato (Quả cà chua) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "flw-lotus",
+    "titleVi": "Hoa sen",
+    "titleEn": "Lotus",
+    "category": "Hoa",
+    "assetType": "master-svg",
+    "path": "svg://master/flower-lotus",
+    "promptSuggestion": "2D children's book gouache illustration of Lotus (Hoa sen) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "flw-sunflower",
+    "titleVi": "Hoa hướng dương",
+    "titleEn": "Sunflower",
+    "category": "Hoa",
+    "assetType": "master-svg",
+    "path": "svg://master/flower-sunflower",
+    "promptSuggestion": "2D children's book gouache illustration of Sunflower (Hoa hướng dương) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "flw-daisy",
+    "titleVi": "Hoa cúc",
+    "titleEn": "Daisy",
+    "category": "Hoa",
+    "assetType": "master-svg",
+    "path": "svg://master/flower-daisy",
+    "promptSuggestion": "2D children's book gouache illustration of Daisy (Hoa cúc) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "tre-bamboo",
+    "titleVi": "Cây tre",
+    "titleEn": "Bamboo",
+    "category": "Cây cối",
+    "assetType": "master-svg",
+    "path": "svg://master/tree-bamboo",
+    "promptSuggestion": "2D children's book gouache illustration of Bamboo (Cây tre) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "tre-oak",
+    "titleVi": "Cây cổ thụ",
+    "titleEn": "Oak Tree",
+    "category": "Cây cối",
+    "assetType": "master-svg",
+    "path": "svg://master/tree-oak",
+    "promptSuggestion": "2D children's book gouache illustration of Oak Tree (Cây cổ thụ) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "foo-rice",
+    "titleVi": "Cơm trắng",
+    "titleEn": "Steamed Rice",
+    "category": "Thức ăn",
+    "assetType": "master-svg",
+    "path": "svg://master/food-rice",
+    "promptSuggestion": "2D children's book gouache illustration of Steamed Rice (Cơm trắng) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "foo-bread",
+    "titleVi": "Bánh mì",
+    "titleEn": "Bread",
+    "category": "Thức ăn",
+    "assetType": "master-svg",
+    "path": "svg://master/food-bread",
+    "promptSuggestion": "2D children's book gouache illustration of Bread (Bánh mì) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "foo-pho",
+    "titleVi": "Phở",
+    "titleEn": "Pho Noodles",
+    "category": "Thức ăn",
+    "assetType": "master-svg",
+    "path": "svg://master/food-pho",
+    "promptSuggestion": "2D children's book gouache illustration of Pho Noodles (Phở) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "drk-water",
+    "titleVi": "Nước lọc",
+    "titleEn": "Water",
+    "category": "Đồ uống",
+    "assetType": "master-svg",
+    "path": "svg://master/drink-water",
+    "promptSuggestion": "2D children's book gouache illustration of Water (Nước lọc) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "drk-milk",
+    "titleVi": "Sữa tươi",
+    "titleEn": "Milk",
+    "category": "Đồ uống",
+    "assetType": "master-svg",
+    "path": "svg://master/drink-milk",
+    "promptSuggestion": "2D children's book gouache illustration of Milk (Sữa tươi) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "drk-juice",
+    "titleVi": "Nước cam",
+    "titleEn": "Orange Juice",
+    "category": "Đồ uống",
+    "assetType": "master-svg",
+    "path": "svg://master/drink-juice",
+    "promptSuggestion": "2D children's book gouache illustration of Orange Juice (Nước cam) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "trn-train",
+    "titleVi": "Tàu hỏa",
+    "titleEn": "Train",
+    "category": "Phương tiện giao thông",
+    "assetType": "master-svg",
+    "path": "svg://master/trans-train",
+    "promptSuggestion": "2D children's book gouache illustration of Train (Tàu hỏa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "trn-plane",
+    "titleVi": "Máy bay",
+    "titleEn": "Airplane",
+    "category": "Phương tiện giao thông",
+    "assetType": "master-svg",
+    "path": "svg://master/trans-plane",
+    "promptSuggestion": "2D children's book gouache illustration of Airplane (Máy bay) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "trn-boat",
+    "titleVi": "Thuyền buồm",
+    "titleEn": "Sailboat",
+    "category": "Phương tiện giao thông",
+    "assetType": "master-svg",
+    "path": "svg://master/trans-boat",
+    "promptSuggestion": "2D children's book gouache illustration of Sailboat (Thuyền buồm) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "trn-bicycle",
+    "titleVi": "Xe đạp",
+    "titleEn": "Bicycle",
+    "category": "Phương tiện giao thông",
+    "assetType": "master-svg",
+    "path": "svg://master/trans-bicycle",
+    "promptSuggestion": "2D children's book gouache illustration of Bicycle (Xe đạp) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "job-doctor",
+    "titleVi": "Bác sĩ",
+    "titleEn": "Doctor",
+    "category": "Nghề nghiệp",
+    "assetType": "master-svg",
+    "path": "svg://master/job-doctor",
+    "promptSuggestion": "2D children's book gouache illustration of Doctor (Bác sĩ) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "job-teacher",
+    "titleVi": "Cô giáo",
+    "titleEn": "Teacher",
+    "category": "Nghề nghiệp",
+    "assetType": "master-svg",
+    "path": "svg://master/job-teacher",
+    "promptSuggestion": "2D children's book gouache illustration of Teacher (Cô giáo) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "job-firefighter",
+    "titleVi": "Lính cứu hỏa",
+    "titleEn": "Firefighter",
+    "category": "Nghề nghiệp",
+    "assetType": "master-svg",
+    "path": "svg://master/job-firefighter",
+    "promptSuggestion": "2D children's book gouache illustration of Firefighter (Lính cứu hỏa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sch-pencil",
+    "titleVi": "Bút chì",
+    "titleEn": "Pencil",
+    "category": "Trường học",
+    "assetType": "master-svg",
+    "path": "svg://master/school-pencil",
+    "promptSuggestion": "2D children's book gouache illustration of Pencil (Bút chì) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sch-backpack",
+    "titleVi": "Cặp sách",
+    "titleEn": "Backpack",
+    "category": "Trường học",
+    "assetType": "master-svg",
+    "path": "svg://master/school-backpack",
+    "promptSuggestion": "2D children's book gouache illustration of Backpack (Cặp sách) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sch-globe",
+    "titleVi": "Quả địa cầu",
+    "titleEn": "Globe",
+    "category": "Trường học",
+    "assetType": "master-svg",
+    "path": "svg://master/school-globe",
+    "promptSuggestion": "2D children's book gouache illustration of Globe (Quả địa cầu) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "nat-mountain",
+    "titleVi": "Ngọn núi",
+    "titleEn": "Mountain",
+    "category": "Thiên nhiên",
+    "assetType": "master-svg",
+    "path": "svg://master/nature-mountain",
+    "promptSuggestion": "2D children's book gouache illustration of Mountain (Ngọn núi) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "nat-river",
+    "titleVi": "Dòng sông",
+    "titleEn": "River",
+    "category": "Thiên nhiên",
+    "assetType": "master-svg",
+    "path": "svg://master/nature-river",
+    "promptSuggestion": "2D children's book gouache illustration of River (Dòng sông) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "nat-rainbow",
+    "titleVi": "Cầu vồng",
+    "titleEn": "Rainbow",
+    "category": "Thiên nhiên",
+    "assetType": "master-svg",
+    "path": "svg://master/nature-rainbow",
+    "promptSuggestion": "2D children's book gouache illustration of Rainbow (Cầu vồng) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "wea-sun",
+    "titleVi": "Nắng ấm",
+    "titleEn": "Sunny",
+    "category": "Thời tiết",
+    "assetType": "master-svg",
+    "path": "svg://master/weather-sun",
+    "promptSuggestion": "2D children's book gouache illustration of Sunny (Nắng ấm) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "wea-rain",
+    "titleVi": "Cơn mưa",
+    "titleEn": "Rainy",
+    "category": "Thời tiết",
+    "assetType": "master-svg",
+    "path": "svg://master/weather-rain",
+    "promptSuggestion": "2D children's book gouache illustration of Rainy (Cơn mưa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "wea-cloud",
+    "titleVi": "Đám mây",
+    "titleEn": "Cloud",
+    "category": "Thời tiết",
+    "assetType": "master-svg",
+    "path": "svg://master/weather-cloud",
+    "promptSuggestion": "2D children's book gouache illustration of Cloud (Đám mây) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sea-spring",
+    "titleVi": "Mùa xuân",
+    "titleEn": "Spring",
+    "category": "Mùa",
+    "assetType": "master-svg",
+    "path": "svg://master/season-spring",
+    "promptSuggestion": "2D children's book gouache illustration of Spring (Mùa xuân) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sea-summer",
+    "titleVi": "Mùa hè",
+    "titleEn": "Summer",
+    "category": "Mùa",
+    "assetType": "master-svg",
+    "path": "svg://master/season-summer",
+    "promptSuggestion": "2D children's book gouache illustration of Summer (Mùa hè) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sea-autumn",
+    "titleVi": "Mùa thu",
+    "titleEn": "Autumn",
+    "category": "Mùa",
+    "assetType": "master-svg",
+    "path": "svg://master/season-autumn",
+    "promptSuggestion": "2D children's book gouache illustration of Autumn (Mùa thu) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sea-winter",
+    "titleVi": "Mùa đông",
+    "titleEn": "Winter",
+    "category": "Mùa",
+    "assetType": "master-svg",
+    "path": "svg://master/season-winter",
+    "promptSuggestion": "2D children's book gouache illustration of Winter (Mùa đông) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "spc-earth",
+    "titleVi": "Trái Đất",
+    "titleEn": "Earth",
+    "category": "Vũ trụ",
+    "assetType": "master-svg",
+    "path": "svg://master/space-earth",
+    "promptSuggestion": "2D children's book gouache illustration of Earth (Trái Đất) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "spc-moon",
+    "titleVi": "Mặt Trăng",
+    "titleEn": "Moon",
+    "category": "Vũ trụ",
+    "assetType": "master-svg",
+    "path": "svg://master/space-moon",
+    "promptSuggestion": "2D children's book gouache illustration of Moon (Mặt Trăng) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "spc-rocket",
+    "titleVi": "Tên lửa",
+    "titleEn": "Rocket",
+    "category": "Vũ trụ",
+    "assetType": "master-svg",
+    "path": "svg://master/space-rocket",
+    "promptSuggestion": "2D children's book gouache illustration of Rocket (Tên lửa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "mus-piano",
+    "titleVi": "Đàn piano",
+    "titleEn": "Piano",
+    "category": "Nhạc cụ",
+    "assetType": "master-svg",
+    "path": "svg://master/music-piano",
+    "promptSuggestion": "2D children's book gouache illustration of Piano (Đàn piano) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "mus-guitar",
+    "titleVi": "Đàn ghi-ta",
+    "titleEn": "Guitar",
+    "category": "Nhạc cụ",
+    "assetType": "master-svg",
+    "path": "svg://master/music-guitar",
+    "promptSuggestion": "2D children's book gouache illustration of Guitar (Đàn ghi-ta) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "mus-drum",
+    "titleVi": "Cái trống",
+    "titleEn": "Drum",
+    "category": "Nhạc cụ",
+    "assetType": "master-svg",
+    "path": "svg://master/music-drum",
+    "promptSuggestion": "2D children's book gouache illustration of Drum (Cái trống) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "spt-soccer",
+    "titleVi": "Bóng đá",
+    "titleEn": "Soccer",
+    "category": "Thể thao",
+    "assetType": "master-svg",
+    "path": "svg://master/sport-soccer",
+    "promptSuggestion": "2D children's book gouache illustration of Soccer (Bóng đá) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "spt-swim",
+    "titleVi": "Bơi lội",
+    "titleEn": "Swimming",
+    "category": "Thể thao",
+    "assetType": "master-svg",
+    "path": "svg://master/sport-swim",
+    "promptSuggestion": "2D children's book gouache illustration of Swimming (Bơi lội) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "geo-island",
+    "titleVi": "Hòn đảo",
+    "titleEn": "Island",
+    "category": "Địa lý",
+    "assetType": "master-svg",
+    "path": "svg://master/geo-island",
+    "promptSuggestion": "2D children's book gouache illustration of Island (Hòn đảo) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "geo-volcano",
+    "titleVi": "Núi lửa",
+    "titleEn": "Volcano",
+    "category": "Địa lý",
+    "assetType": "master-svg",
+    "path": "svg://master/geo-volcano",
+    "promptSuggestion": "2D children's book gouache illustration of Volcano (Núi lửa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "flg-vietnam",
+    "titleVi": "Cờ Việt Nam",
+    "titleEn": "Flag of Vietnam",
+    "category": "Quốc kỳ",
+    "assetType": "master-svg",
+    "path": "svg://master/flag-vietnam",
+    "promptSuggestion": "2D children's book gouache illustration of Flag of Vietnam (Cờ Việt Nam) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "flg-japan",
+    "titleVi": "Cờ Nhật Bản",
+    "titleEn": "Flag of Japan",
+    "category": "Quốc kỳ",
+    "assetType": "master-svg",
+    "path": "svg://master/flag-japan",
+    "promptSuggestion": "2D children's book gouache illustration of Flag of Japan (Cờ Nhật Bản) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "flg-france",
+    "titleVi": "Cờ Pháp",
+    "titleEn": "Flag of France",
+    "category": "Quốc kỳ",
+    "assetType": "master-svg",
+    "path": "svg://master/flag-france",
+    "promptSuggestion": "2D children's book gouache illustration of Flag of France (Cờ Pháp) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "lnd-onepillar",
+    "titleVi": "Chùa Một Cột",
+    "titleEn": "One Pillar Pagoda",
+    "category": "Công trình nổi tiếng",
+    "assetType": "master-svg",
+    "path": "svg://master/landmark-pagoda",
+    "promptSuggestion": "2D children's book gouache illustration of One Pillar Pagoda (Chùa Một Cột) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "lnd-eiffel",
+    "titleVi": "Tháp Eiffel",
+    "titleEn": "Eiffel Tower",
+    "category": "Công trình nổi tiếng",
+    "assetType": "master-svg",
+    "path": "svg://master/landmark-eiffel",
+    "promptSuggestion": "2D children's book gouache illustration of Eiffel Tower (Tháp Eiffel) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-cup",
+    "titleVi": "Cái cốc",
+    "titleEn": "Cup",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "/learning/v3-cup.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Cup (Cái cốc) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-spoon",
+    "titleVi": "Cái thìa",
+    "titleEn": "Spoon",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "/learning/v3-spoon.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Spoon (Cái thìa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-plate",
+    "titleVi": "Cái đĩa",
+    "titleEn": "Plate",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "/learning/v3-plate.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Plate (Cái đĩa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-ball",
+    "titleVi": "Quả bóng",
+    "titleEn": "Ball",
+    "category": "Thể thao",
+    "assetType": "master-svg",
+    "path": "/learning/v3-ball.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Ball (Quả bóng) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-hat",
+    "titleVi": "Cái mũ",
+    "titleEn": "Hat",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "/learning/v3-hat.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Hat (Cái mũ) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-shoe",
+    "titleVi": "Chiếc giày",
+    "titleEn": "Shoe",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "/learning/v3-shoe.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Shoe (Chiếc giày) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-bag",
+    "titleVi": "Cái cặp",
+    "titleEn": "Bag",
+    "category": "Trường học",
+    "assetType": "master-svg",
+    "path": "/learning/v3-bag.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Bag (Cái cặp) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-bed",
+    "titleVi": "Cái giường",
+    "titleEn": "Bed",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "/learning/v3-bed.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Bed (Cái giường) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-box",
+    "titleVi": "Cái hộp",
+    "titleEn": "Box",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "/learning/v3-box.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Box (Cái hộp) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-kite",
+    "titleVi": "Cánh diều",
+    "titleEn": "Kite",
+    "category": "Thể thao",
+    "assetType": "master-svg",
+    "path": "/learning/v3-kite.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Kite (Cánh diều) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-egg",
+    "titleVi": "Quả trứng",
+    "titleEn": "Egg",
+    "category": "Thức ăn",
+    "assetType": "master-svg",
+    "path": "/learning/v3-egg.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Egg (Quả trứng) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-grapes",
+    "titleVi": "Quả nho",
+    "titleEn": "Grapes",
+    "category": "Trái cây",
+    "assetType": "master-svg",
+    "path": "/learning/v3-grapes.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Grapes (Quả nho) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-orange",
+    "titleVi": "Quả cam",
+    "titleEn": "Orange",
+    "category": "Trái cây",
+    "assetType": "master-svg",
+    "path": "/learning/v3-orange.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Orange (Quả cam) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-pear",
+    "titleVi": "Quả lê",
+    "titleEn": "Pear",
+    "category": "Trái cây",
+    "assetType": "master-svg",
+    "path": "/learning/v3-pear.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Pear (Quả lê) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-lemon",
+    "titleVi": "Quả chanh vàng",
+    "titleEn": "Lemon",
+    "category": "Trái cây",
+    "assetType": "master-svg",
+    "path": "/learning/v3-lemon.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Lemon (Quả chanh vàng) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-corn",
+    "titleVi": "Bắp ngô",
+    "titleEn": "Corn",
+    "category": "Rau củ",
+    "assetType": "master-svg",
+    "path": "/learning/v3-corn.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Corn (Bắp ngô) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-potato",
+    "titleVi": "Củ khoai tây",
+    "titleEn": "Potato",
+    "category": "Rau củ",
+    "assetType": "master-svg",
+    "path": "/learning/v3-potato.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Potato (Củ khoai tây) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-cucumber",
+    "titleVi": "Quả dưa chuột",
+    "titleEn": "Cucumber",
+    "category": "Rau củ",
+    "assetType": "master-svg",
+    "path": "/learning/v3-cucumber.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Cucumber (Quả dưa chuột) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-fish",
+    "titleVi": "Con cá",
+    "titleEn": "Fish",
+    "category": "Sinh vật biển",
+    "assetType": "master-svg",
+    "path": "/learning/v3-fish.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Fish (Con cá) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-bus",
+    "titleVi": "Xe buýt",
+    "titleEn": "Bus",
+    "category": "Phương tiện giao thông",
+    "assetType": "master-svg",
+    "path": "/learning/v3-bus.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Bus (Xe buýt) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-boat",
+    "titleVi": "Thuyền buồm",
+    "titleEn": "Sailboat",
+    "category": "Phương tiện giao thông",
+    "assetType": "master-svg",
+    "path": "/learning/v3-boat.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Sailboat (Thuyền buồm) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-key",
+    "titleVi": "Chìa khóa",
+    "titleEn": "Key",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "/learning/v3-key.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Key (Chìa khóa) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-leaf",
+    "titleVi": "Chiếc lá",
+    "titleEn": "Leaf",
+    "category": "Cây cối",
+    "assetType": "master-svg",
+    "path": "/learning/v3-leaf.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Leaf (Chiếc lá) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-cloud",
+    "titleVi": "Đám mây",
+    "titleEn": "Cloud",
+    "category": "Thời tiết",
+    "assetType": "master-svg",
+    "path": "/learning/v3-cloud.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Cloud (Đám mây) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-brush",
+    "titleVi": "Cọ vẽ",
+    "titleEn": "Paintbrush",
+    "category": "Trường học",
+    "assetType": "master-svg",
+    "path": "/learning/v3-brush.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Paintbrush (Cọ vẽ) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-pot",
+    "titleVi": "Cái nồi",
+    "titleEn": "Pot",
+    "category": "Đồ vật",
+    "assetType": "master-svg",
+    "path": "/learning/v3-pot.svg",
+    "promptSuggestion": "2D children's book gouache illustration of Pot (Cái nồi) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-11",
+    "titleVi": "mười một",
+    "titleEn": "eleven",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-11.svg",
+    "promptSuggestion": "2D children's book gouache illustration of eleven (mười một) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-12",
+    "titleVi": "mười hai",
+    "titleEn": "twelve",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-12.svg",
+    "promptSuggestion": "2D children's book gouache illustration of twelve (mười hai) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-13",
+    "titleVi": "mười ba",
+    "titleEn": "thirteen",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-13.svg",
+    "promptSuggestion": "2D children's book gouache illustration of thirteen (mười ba) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-14",
+    "titleVi": "mười bốn",
+    "titleEn": "fourteen",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-14.svg",
+    "promptSuggestion": "2D children's book gouache illustration of fourteen (mười bốn) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-15",
+    "titleVi": "mười lăm",
+    "titleEn": "fifteen",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-15.svg",
+    "promptSuggestion": "2D children's book gouache illustration of fifteen (mười lăm) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-16",
+    "titleVi": "mười sáu",
+    "titleEn": "sixteen",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-16.svg",
+    "promptSuggestion": "2D children's book gouache illustration of sixteen (mười sáu) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-17",
+    "titleVi": "mười bảy",
+    "titleEn": "seventeen",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-17.svg",
+    "promptSuggestion": "2D children's book gouache illustration of seventeen (mười bảy) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-18",
+    "titleVi": "mười tám",
+    "titleEn": "eighteen",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-18.svg",
+    "promptSuggestion": "2D children's book gouache illustration of eighteen (mười tám) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-19",
+    "titleVi": "mười chín",
+    "titleEn": "nineteen",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-19.svg",
+    "promptSuggestion": "2D children's book gouache illustration of nineteen (mười chín) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "v3-count-20",
+    "titleVi": "hai mươi",
+    "titleEn": "twenty",
+    "category": "Số đếm",
+    "assetType": "master-svg",
+    "path": "/learning/v3-count-20.svg",
+    "promptSuggestion": "2D children's book gouache illustration of twenty (hai mươi) on soft cream pastel backdrop, crisp outline, friendly educational style.",
+    "reusedIn": [
+      "EncyclopediaWorld",
+      "FlashcardEngine",
+      "Games"
+    ]
+  },
+  {
+    "id": "sample_lotus_garden",
+    "titleVi": "Ảnh mẫu sample_lotus_garden",
+    "titleEn": "Sample sample_lotus_garden",
+    "category": "published-library",
+    "assetType": "custom-imported",
+    "path": "/content/packs/official-starter-v1/images/sample_lotus_garden.svg",
+    "promptSuggestion": "Safe vector pastel children illustration",
+    "reusedIn": [
+      "mc-official-flashcard-lotus",
+      "mc-official-vi-reading-vuon-sang",
+      "mc-official-story-mimi-garden",
+      "mc-official-linking-picnic",
+      "mc-official-storymem-butterfly",
+      "mc-official-peg-numbers-1-4",
+      "mc-official-photomem-garden",
+      "mc-official-grid-fruit-3x3",
+      "mc-official-audmem-garden-chain",
+      "mc-official-encyc-lotus",
+      "mc-official-dailyplan-w1d1"
+    ]
+  },
+  {
+    "id": "sample_mimi_star",
+    "titleVi": "Ảnh mẫu sample_mimi_star",
+    "titleEn": "Sample sample_mimi_star",
+    "category": "published-library",
+    "assetType": "custom-imported",
+    "path": "/content/packs/official-starter-v1/images/sample_mimi_star.svg",
+    "promptSuggestion": "Safe vector pastel children illustration",
+    "reusedIn": [
+      "mc-official-phonics-sh",
+      "mc-official-story-mimi-garden",
+      "mc-official-linking-picnic",
+      "mc-official-storymem-butterfly",
+      "mc-official-peg-numbers-1-4",
+      "mc-official-grid-fruit-3x3",
+      "mc-official-imgtrain-cloud-balloon",
+      "mc-official-audmem-garden-chain",
+      "mc-official-logic-odd-one"
+    ]
+  },
+  {
+    "id": "sample_sunny_fruit",
+    "titleVi": "Ảnh mẫu sample_sunny_fruit",
+    "titleEn": "Sample sample_sunny_fruit",
+    "category": "published-library",
+    "assetType": "custom-imported",
+    "path": "/content/packs/official-starter-v1/images/sample_sunny_fruit.svg",
+    "promptSuggestion": "Safe vector pastel children illustration",
+    "reusedIn": [
+      "mc-official-en-reading-sunny-park",
+      "mc-official-dialogue-breakfast",
+      "mc-official-story-mimi-garden",
+      "mc-official-mindmap-fruits",
+      "mc-official-linking-picnic",
+      "mc-official-storymem-butterfly",
+      "mc-official-peg-numbers-1-4",
+      "mc-official-grid-fruit-3x3",
+      "mc-official-audmem-garden-chain",
+      "mc-official-math-apples-add",
+      "mc-official-logic-odd-one",
+      "mc-official-offscreen-sensory-leaf",
+      "mc-official-dailyplan-w1d1"
+    ]
+  }
+]

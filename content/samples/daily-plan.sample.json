@@ -1,0 +1,70 @@
+{
+  "id": "mc-sample-dailyplan-w1d1",
+  "version": "1.0.0",
+  "type": "daily-plan",
+  "title": "Giáo Án Mẫu 5 Phút: Buổi Sáng Khu Vườn",
+  "topic": "Thiên nhiên & Trái cây",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids"
+  ],
+  "level": 1,
+  "language": "bilingual",
+  "learningGoal": "Hoàn thành chu trình 5 phút nhẹ nhàng: Flashcard -> Trí nhớ -> Toán trực quan -> Hoạt động thực tế.",
+  "content": "Giáo án mẫu chuẩn cho cha mẹ bận rộn: mở lên và cùng con học ngay trong 5 phút.",
+  "parentGuide": "Mẹ đi theo đúng 3 bước ngắn, kết thúc bằng lời khen ấm áp và 1 hoạt động chạm trái cây ngoài màn hình.",
+  "childGuide": "Hôm nay mẹ con mình cùng đi thăm khu vườn 5 phút siêu vui nhé!",
+  "imageRefs": [
+    "sample_lotus_garden",
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [
+    "audio_sample_intro"
+  ],
+  "recommendedMinutes": 5,
+  "tags": [
+    "daily-plan",
+    "5-min",
+    "starter"
+  ],
+  "payload": {
+    "week": 1,
+    "dayInWeek": 1,
+    "durationMinutes": 5,
+    "themeVi": "Khu Vườn Hoa Sen & Trái Cây",
+    "themeEn": "Lotus Garden & Fresh Fruits",
+    "steps": [
+      {
+        "order": 1,
+        "titleVi": "Chào buổi sáng & Thẻ Hoa Sen",
+        "kind": "flashcard",
+        "contentItemId": "mc-sample-flashcard-lotus",
+        "moduleId": "encyclopedia-world",
+        "minutes": 1,
+        "parentSayVi": "Chào con yêu, hôm nay mình ngắm bông hoa sen thật xinh nhé!",
+        "parentDoVi": "Giơ thẻ Hoa Sen và đọc song ngữ cùng bé 2 lần."
+      },
+      {
+        "order": 2,
+        "titleVi": "Chụp ảnh trí nhớ Hồ Sen",
+        "kind": "photo-memory",
+        "contentItemId": "mc-sample-photomem-garden",
+        "moduleId": "memory-island",
+        "minutes": 2,
+        "parentSayVi": "Mắt bé làm máy ảnh chụp bức tranh trong 6 giây nào!",
+        "parentDoVi": "Để bé quan sát thoải mái rồi cùng trả lời câu hỏi màu sắc."
+      },
+      {
+        "order": 3,
+        "titleVi": "Toán vui đếm táo (3 + 2)",
+        "kind": "visual-math",
+        "contentItemId": "mc-sample-math-apples-add",
+        "moduleId": "math-kingdom",
+        "minutes": 2,
+        "parentSayVi": "Mẹ con mình cùng đếm xem giỏ có tất cả mấy quả táo nhé!",
+        "parentDoVi": "Cùng bé chạm đếm từng quả và khen bé khi hoàn thành."
+      }
+    ],
+    "offScreenSuggestionVi": "Cất màn hình và cho bé rửa tay, sờ vỏ 1 quả táo và 1 quả cam thật trong bếp."
+  }
+}

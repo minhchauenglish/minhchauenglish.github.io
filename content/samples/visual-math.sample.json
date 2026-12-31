@@ -1,0 +1,43 @@
+{
+  "id": "mc-sample-math-apples-add",
+  "version": "1.0.0",
+  "type": "visual-math",
+  "title": "Toán Trực Quan: Cộng Trái Cây (3 + 2)",
+  "topic": "Toán học mầm non vui",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Giúp bé hiểu bản chất phép cộng qua hình ảnh trực quan cụ thể thay vì học vẹt.",
+  "content": "Mẹ có 3 quả táo đỏ, bé hái thêm 2 quả nữa. Hỏi cả hai mẹ con có tất cả bao nhiêu quả táo?",
+  "parentGuide": "Mẹ cho bé đếm chấm/trái cây bên trái (3), đếm tiếp bên phải (4, 5) để tự tìm ra kết quả.",
+  "childGuide": "Bé đếm thật vui hai nhóm trái cây rồi chọn con số đúng nhé!",
+  "imageRefs": [
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [],
+  "recommendedMinutes": 3,
+  "tags": [
+    "math",
+    "addition",
+    "visual"
+  ],
+  "payload": {
+    "mathKind": "addition",
+    "leftValue": 3,
+    "rightValue": 2,
+    "operator": "+",
+    "answer": 5,
+    "objectLabel": "quả táo",
+    "objectImageRef": "sample_sunny_fruit",
+    "choices": [
+      4,
+      5,
+      6
+    ],
+    "visualHintVi": "Đếm 3 quả bên trái rồi đếm tiếp thêm 2 quả bên phải: 3... 4, 5!"
+  }
+}

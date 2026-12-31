@@ -1,0 +1,10 @@
+Piper phonemize WASM 1.0.0 by Konstantin Paulus, MIT
+https://github.com/diffusion-studio/piper-wasm
+https://registry.npmjs.org/@diffusionstudio/piper-wasm/-/piper-wasm-1.0.0.tgz
+Includes eSpeak NG, GPL v3 or later, https://github.com/espeak-ng/espeak-ng
+Piper phonemize source https://github.com/rhasspy/piper-phonemize
+ONNX Runtime Web 1.18.0, Microsoft, MIT https://github.com/microsoft/onnxruntime/tree/v1.18.0
+Models and model cards from rhasspy/piper-voices
+https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000/medium
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/lessac/medium
+The app includes unmodified ONNX models and derived speech samples, normalized, segmented and encoded as WAV/MP3.

@@ -1,0 +1,77 @@
+{
+  "id": "mc-sample-story-mimi-garden",
+  "version": "1.0.0",
+  "type": "story",
+  "title": "Truyện Kể: Mimi Chăm Sóc Hồ Sen",
+  "topic": "Thiên nhiên & Lòng yêu thương",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius"
+  ],
+  "level": 1,
+  "language": "bilingual",
+  "learningGoal": "Phát triển vốn từ kể chuyện, trí tưởng tượng và thói quen yêu thiên nhiên.",
+  "content": "Câu chuyện 3 trang về bé Mimi tưới nước cho hồ sen nhỏ và đón ánh nắng ban mai.",
+  "parentGuide": "Mẹ đọc chậm từng trang, dừng lại chỉ tranh để bé đoán chuyện gì sẽ xảy ra ở trang tiếp theo.",
+  "childGuide": "Bé lật từng trang truyện và nghe câu chuyện của bạn Mimi nhé!",
+  "imageRefs": [
+    "sample_lotus_garden",
+    "sample_mimi_star",
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [
+    "audio_sample_intro"
+  ],
+  "recommendedMinutes": 4,
+  "tags": [
+    "story",
+    "mimi",
+    "nature"
+  ],
+  "questions": [
+    {
+      "id": "q-story-mimi",
+      "question": "Mimi nhìn thấy điều gì lấp lánh trên lá sen?",
+      "options": [
+        "Giọt sương mai",
+        "Chiếc xe tải",
+        "Đôi giày"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trên chiếc lá sen xanh có những giọt sương mai tròn xoe lấp lánh."
+    }
+  ],
+  "payload": {
+    "coverImageRef": "sample_lotus_garden",
+    "targetSounds": [
+      "s",
+      "m"
+    ],
+    "trickyWords": [
+      "the",
+      "morning"
+    ],
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Sáng sớm, Mimi mang bình tưới nhỏ ra ngắm hồ sen hồng trước sân.",
+        "translationVi": "Early in the morning, Mimi walks out to admire the pink lotus pond.",
+        "imageRef": "sample_lotus_garden",
+        "audioRef": "audio_sample_intro"
+      },
+      {
+        "pageNumber": 2,
+        "text": "Trên chiếc lá sen xanh tròn có những giọt sương mai lấp lánh như ngôi sao nhỏ.",
+        "translationVi": "On the round green leaf, morning dewdrops sparkle like tiny stars.",
+        "imageRef": "sample_mimi_star"
+      },
+      {
+        "pageNumber": 3,
+        "text": "Mimi mỉm cười hái táo đỏ và cam ngọt mang vào mời mẹ cùng ăn sáng.",
+        "translationVi": "Mimi smiles and brings red apples and sweet oranges to share breakfast with Mom.",
+        "imageRef": "sample_sunny_fruit"
+      }
+    ]
+  }
+}

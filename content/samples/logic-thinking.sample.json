@@ -1,0 +1,54 @@
+{
+  "id": "mc-sample-logic-odd-one",
+  "version": "1.0.0",
+  "type": "logic-thinking",
+  "title": "Tư Duy Logic: Tìm Vật Khác Nhóm",
+  "topic": "Phân loại & Quan sát logic",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Phát triển kỹ năng quan sát điểm chung và tìm ra phần tử không thuộc cùng nhóm.",
+  "content": "Trong 3 thẻ dưới đây có 2 loại trái cây ăn được và 1 ngôi sao trên bầu trời. Vật nào khác nhóm?",
+  "parentGuide": "Hỏi bé lý do vì sao bé chọn thẻ đó để khuyến khích khả năng diễn đạt tư duy.",
+  "childGuide": "Bé tinh mắt tìm xem bạn nào không phải là trái cây nhé!",
+  "imageRefs": [
+    "sample_sunny_fruit",
+    "sample_mimi_star"
+  ],
+  "audioRefs": [],
+  "recommendedMinutes": 3,
+  "tags": [
+    "logic",
+    "odd-one-out"
+  ],
+  "payload": {
+    "logicKind": "odd-one-out",
+    "promptVi": "Trong 3 thẻ sau, thẻ nào KHÔNG thuộc nhóm Trái cây?",
+    "items": [
+      {
+        "id": "item-apple",
+        "label": "Quả Táo Đỏ",
+        "imageRef": "sample_sunny_fruit",
+        "group": "fruit"
+      },
+      {
+        "id": "item-orange",
+        "label": "Quả Cam Ngọt",
+        "imageRef": "sample_sunny_fruit",
+        "group": "fruit"
+      },
+      {
+        "id": "item-star",
+        "label": "Ngôi Sao Mimi",
+        "imageRef": "sample_mimi_star",
+        "group": "sky"
+      }
+    ],
+    "correctItemId": "item-star",
+    "ruleExplanationVi": "Quả Táo Đỏ và Quả Cam Ngọt đều là trái cây, còn Ngôi Sao tỏa sáng trên bầu trời!"
+  }
+}

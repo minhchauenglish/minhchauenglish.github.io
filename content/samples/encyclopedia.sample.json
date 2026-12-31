@@ -1,0 +1,48 @@
+{
+  "id": "mc-sample-encyc-lotus",
+  "version": "1.0.0",
+  "type": "encyclopedia",
+  "title": "Bách Khoa Toàn Thư: Bí Mật Lá Sen",
+  "topic": "Khoa học tự nhiên quanh bé",
+  "ageGroups": [
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 2,
+  "language": "bilingual",
+  "learningGoal": "Mở rộng tri thức bách khoa khoa học theo phương pháp Glenn Doman Bits of Intelligence.",
+  "content": "Khám phá hiệu ứng lá sen giúp mặt lá luôn sạch sẽ và không thấm nước mưa.",
+  "parentGuide": "Mẹ đọc ngắn gọn từng sự thật thú vị trong 1 phút, không kiểm tra căng thẳng.",
+  "childGuide": "Bé có biết vì sao lá sen luôn sạch bong dù mọc trong bùn không nào?",
+  "imageRefs": [
+    "sample_lotus_garden"
+  ],
+  "audioRefs": [
+    "audio_sample_intro"
+  ],
+  "recommendedMinutes": 2,
+  "tags": [
+    "encyclopedia",
+    "science",
+    "glenn-doman"
+  ],
+  "payload": {
+    "categoryId": "science-nature",
+    "categoryVi": "Khoa học & Thiên nhiên",
+    "categoryEn": "Science & Nature",
+    "wordVi": "Hiệu ứng lá sen",
+    "wordEn": "Lotus Effect",
+    "factVi": "Bề mặt lá sen có hàng triệu gai siêu nhỏ khiến giọt nước lăn tròn và cuốn sạch bụi bẩn.",
+    "factEn": "Lotus leaves have microscopic bumps that make water droplets roll off and carry away dirt.",
+    "extendedFactsVi": [
+      "Hoa sen thường nở rộ vào buổi sáng sớm và khép nhẹ cánh vào chiều tối.",
+      "Hạt sen, ngó sen và lá sen đều được dùng làm những món ăn ngon bổ dưỡng."
+    ],
+    "illustrationKey": "sample_lotus_garden",
+    "palette": [
+      "#E0F7FA",
+      "#0E7490"
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minhchau-genius360.local/schemas/daily-plan.schema.json",
+  "title": "Minh Chau Little Genius 360 — Daily Lesson Plan Schema",
+  "description": "Giáo án học cùng mẹ hằng ngày (5, 10 hoặc 15 phút) tích hợp trực tiếp vào One-Click Learning.",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "type",
+    "title",
+    "topic",
+    "ageGroups",
+    "level",
+    "language",
+    "learningGoal",
+    "content",
+    "parentGuide",
+    "childGuide",
+    "imageRefs",
+    "audioRefs",
+    "recommendedMinutes",
+    "payload"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 120,
+      "pattern": "^[a-zA-Z0-9._-]+$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+(\\.\\d+)?$"
+    },
+    "type": {
+      "const": "daily-plan"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "ageGroups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "baby",
+          "explorer",
+          "little-kids",
+          "smart-kids",
+          "little-genius",
+          "super-genius"
+        ]
+      }
+    },
+    "level": {
+      "type": "integer",
+      "enum": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "vi",
+        "en",
+        "bilingual"
+      ]
+    },
+    "learningGoal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parentGuide": {
+      "type": "string",
+      "minLength": 1
+    },
+    "childGuide": {
+      "type": "string",
+      "minLength": 1
+    },
+    "imageRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "audioRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "question",
+          "options",
+          "correctIndex"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "options": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "correctIndex": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "audioRef": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "recommendedMinutes": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 60
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "payload": {
+      "type": "object",
+      "required": [
+        "durationMinutes",
+        "themeVi",
+        "steps",
+        "offScreenSuggestionVi"
+      ],
+      "properties": {
+        "week": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 52
+        },
+        "dayInWeek": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 7
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "enum": [
+            5,
+            10,
+            15
+          ]
+        },
+        "themeVi": {
+          "type": "string",
+          "minLength": 1
+        },
+        "themeEn": {
+          "type": "string"
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "order",
+              "titleVi",
+              "kind",
+              "minutes",
+              "parentSayVi",
+              "parentDoVi"
+            ],
+            "properties": {
+              "order": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "titleVi": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "type": "string",
+                "minLength": 1
+              },
+              "contentItemId": {
+                "type": "string"
+              },
+              "moduleId": {
+                "type": "string"
+              },
+              "minutes": {
+                "type": "number",
+                "minimum": 1
+              },
+              "parentSayVi": {
+                "type": "string",
+                "minLength": 1
+              },
+              "parentDoVi": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "offScreenSuggestionVi": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

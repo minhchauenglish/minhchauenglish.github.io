@@ -1,0 +1,44 @@
+{
+  "id": "mc-sample-offscreen-sensory-leaf",
+  "version": "1.0.0",
+  "type": "offscreen-activity",
+  "title": "Ngoài Màn Hình: Chạm Quả Tươi & Ngửi Hương Thơm",
+  "topic": "Hoạt động giác quan cùng mẹ",
+  "ageGroups": [
+    "baby",
+    "explorer",
+    "little-kids"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Phát triển xúc giác, khứu giác và gắn kết mẹ con hoàn toàn không cần màn hình.",
+  "content": "Mẹ cho bé cầm, chạm vỏ nhẵn của quả táo và vỏ sần nhẹ của quả cam thật trong bếp.",
+  "parentGuide": "Với bé 0–18 tháng, mẹ cất điện thoại sang một bên, đặt quả tươi đã rửa sạch vào tay bé dưới sự giám sát và mô tả dịu dàng.",
+  "childGuide": "Bé cùng mẹ chạm nhẹ, lăn quả tròn và ngửi hương thơm tự nhiên nhé!",
+  "imageRefs": [
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [],
+  "recommendedMinutes": 5,
+  "tags": [
+    "offscreen",
+    "baby-safe",
+    "sensory"
+  ],
+  "payload": {
+    "materialsNeeded": [
+      "1 quả táo đỏ đã rửa sạch",
+      "1 quả cam tươi",
+      "1 chiếc khăn mềm sạch"
+    ],
+    "stepsVi": [
+      "Mẹ ngồi đối diện bé, đặt quả táo và quả cam lên chiếc khăn mềm.",
+      "Cho bé sờ vỏ táo trơn nhẵn rồi sờ vỏ cam hơi sần, nói chậm: \"Nhẵn mịn — Sần sùi\".",
+      "Đưa quả cam lại gần để bé ngửi mùi tinh dầu thơm mát và mỉm cười giao tiếp bằng ánh mắt."
+    ],
+    "guidingQuestionVi": "Quả nào có vỏ trơn mịn, quả nào thơm mùi cam dịu nhẹ nhỉ?",
+    "safetyNoteVi": "Luôn có cha mẹ ngồi sát bên; chỉ cho bé cầm nguyên quả lớn sạch sẽ, không dùng mảnh nhỏ gây hóc.",
+    "skillFocus": "Xúc giác, khứu giác & ngôn ngữ đầu đời",
+    "illustrationKey": "sample_sunny_fruit"
+  }
+}

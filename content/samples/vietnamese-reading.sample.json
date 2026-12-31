@@ -1,0 +1,93 @@
+{
+  "id": "mc-sample-vi-reading-vuon-sang",
+  "version": "1.0.0",
+  "type": "vietnamese-reading",
+  "title": "Khu Vườn Buổi Sáng",
+  "topic": "Gia đình & Thiên nhiên",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Bé nhận mặt chữ cái đơn giản, tập ghép vần nhẹ nhàng và đọc thành câu ngắn 4–6 tiếng.",
+  "content": "Buổi sáng nắng lên vàng tươi. Bé và mẹ ra vườn tưới hoa sen. Chim nhỏ hót líu lo trên cành.",
+  "parentGuide": "Mẹ chỉ tay từng tiếng theo nhịp chậm, khuyến khích bé đọc lại cụm từ quen thuộc như \"hoa sen\", \"nắng vàng\".",
+  "childGuide": "Bé chỉ tay theo từng chữ và đọc vang cùng mẹ nhé!",
+  "imageRefs": [
+    "sample_lotus_garden"
+  ],
+  "audioRefs": [
+    "audio_sample_intro"
+  ],
+  "recommendedMinutes": 3,
+  "tags": [
+    "đọc sớm",
+    "tiếng Việt",
+    "vườn"
+  ],
+  "questions": [
+    {
+      "id": "q-vi-1",
+      "question": "Buổi sáng bé và mẹ ra vườn làm gì?",
+      "options": [
+        "Tưới hoa sen",
+        "Ngủ trưa",
+        "Xem phim"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong bài đọc có câu: Bé và mẹ ra vườn tưới hoa sen."
+    }
+  ],
+  "payload": {
+    "words": [
+      "nắng vàng",
+      "hoa sen",
+      "khu vườn",
+      "chim nhỏ"
+    ],
+    "sentences": [
+      "Buổi sáng nắng lên vàng tươi.",
+      "Bé và mẹ ra vườn tưới hoa sen.",
+      "Chim nhỏ hót líu lo trên cành."
+    ],
+    "targetLetters": [
+      "n",
+      "h",
+      "s",
+      "v"
+    ],
+    "toneFocus": [
+      "sắc",
+      "huyền",
+      "hỏi"
+    ],
+    "syllableBreakdown": [
+      {
+        "word": "nắng",
+        "syllables": [
+          "n",
+          "ăng",
+          "sắc"
+        ]
+      },
+      {
+        "word": "sen",
+        "syllables": [
+          "s",
+          "en"
+        ]
+      },
+      {
+        "word": "vườn",
+        "syllables": [
+          "v",
+          "ươn",
+          "huyền"
+        ]
+      }
+    ],
+    "illustrationKey": "sample_lotus_garden"
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-04-01T00:00:00.000Z",
+  "totalBuiltInCards": 133,
+  "totalPublishedPacks": 1,
+  "totalPublishedItems": 20,
+  "supportedContentTypes": [
+    "flashcard",
+    "vietnamese-reading",
+    "english-reading",
+    "phonics",
+    "bilingual-dialogue",
+    "story",
+    "mind-map",
+    "linking-memory",
+    "story-memory",
+    "peg-memory",
+    "photo-memory",
+    "mandala",
+    "memory-grid",
+    "image-training",
+    "auditory-memory",
+    "visual-math",
+    "logic-thinking",
+    "encyclopedia",
+    "offscreen-activity",
+    "daily-plan"
+  ],
+  "publishedPacks": [
+    {
+      "packId": "official-starter-v1",
+      "name": "Thư Viện Khởi Đầu Chính Thức V1 — Khu Vườn Minh Châu",
+      "version": "1.0.0",
+      "description": "Gói học liệu xuất bản chính thức gồm trọn bộ 20 dạng bài học song ngữ, hình minh họa an toàn và âm thanh mẫu sẵn sàng học offline.",
+      "author": "Học viện Minh Châu",
+      "updatedAt": "2026-04-01T00:00:00.000Z",
+      "ageGroups": [
+        "baby",
+        "explorer",
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "itemCount": 20,
+      "typesIncluded": [
+        "flashcard",
+        "vietnamese-reading",
+        "english-reading",
+        "phonics",
+        "bilingual-dialogue",
+        "story",
+        "mind-map",
+        "linking-memory",
+        "story-memory",
+        "peg-memory",
+        "photo-memory",
+        "mandala",
+        "memory-grid",
+        "image-training",
+        "auditory-memory",
+        "visual-math",
+        "logic-thinking",
+        "encyclopedia",
+        "offscreen-activity",
+        "daily-plan"
+      ],
+      "manifestUrl": "/content/packs/official-starter-v1/manifest.json",
+      "bundleJsonUrl": "/content/packs/official-starter-v1/bundle.json",
+      "zipUrl": "/content/packs/official-starter-v1/official-starter-v1.zip",
+      "sizeLabel": "59 KB"
+    }
+  ],
+  "items": [
+    {
+      "id": "mc-official-flashcard-lotus",
+      "version": "1.0.0",
+      "type": "flashcard",
+      "title": "Thẻ Học Song Ngữ: Hoa Sen (Lotus)",
+      "topic": "Thiên nhiên & Hoa cỏ",
+      "ageGroups": [
+        "explorer",
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-vi-reading-vuon-sang",
+      "version": "1.0.0",
+      "type": "vietnamese-reading",
+      "title": "Khu Vườn Buổi Sáng",
+      "topic": "Gia đình & Thiên nhiên",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-en-reading-sunny-park",
+      "version": "1.0.0",
+      "type": "english-reading",
+      "title": "Sunny Fruit Basket",
+      "topic": "Fruits & Morning Routine",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-phonics-sh",
+      "version": "1.0.0",
+      "type": "phonics",
+      "title": "Synthetic Phonics: Âm Đôi SH (/ʃ/)",
+      "topic": "Synthetic Phonics — Digraphs",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "bilingual",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-dialogue-breakfast",
+      "version": "1.0.0",
+      "type": "bilingual-dialogue",
+      "title": "Hội Thoại Song Ngữ: Chia Sẻ Trái Cây",
+      "topic": "Giao tiếp hằng ngày cùng mẹ",
+      "ageGroups": [
+        "explorer",
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-story-mimi-garden",
+      "version": "1.0.0",
+      "type": "story",
+      "title": "Truyện Kể: Mimi Chăm Sóc Hồ Sen",
+      "topic": "Thiên nhiên & Lòng yêu thương",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-mindmap-fruits",
+      "version": "1.0.0",
+      "type": "mind-map",
+      "title": "Sơ Đồ Tư Duy: Thế Giới Trái Cây",
+      "topic": "Tư duy phân loại & Từ vựng",
+      "ageGroups": [
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "bilingual",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-linking-picnic",
+      "version": "1.0.0",
+      "type": "linking-memory",
+      "title": "Linking Memory: Chuyến Dã Ngoại 4 Hình",
+      "topic": "Trí nhớ liên kết Shichida",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-storymem-butterfly",
+      "version": "1.0.0",
+      "type": "story-memory",
+      "title": "Story Memory: Sắp Xếp 3 Cảnh Khu Vườn",
+      "topic": "Trí nhớ trình tự câu chuyện",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-peg-numbers-1-4",
+      "version": "1.0.0",
+      "type": "peg-memory",
+      "title": "Peg Memory: Móc Số Kỳ Diệu 1–3",
+      "topic": "Trí nhớ móc số Shichida",
+      "ageGroups": [
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-photomem-garden",
+      "version": "1.0.0",
+      "type": "photo-memory",
+      "title": "Photo Memory: Chụp Ảnh Hồ Hoa Sen",
+      "topic": "Trí nhớ chụp ảnh Shichida",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-mandala-sunflower",
+      "version": "1.0.0",
+      "type": "mandala",
+      "title": "Mandala Trí Nhớ: Hoa Nắng 8 Vùng",
+      "topic": "Mandala não phải Shichida",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-grid-fruit-3x3",
+      "version": "1.0.0",
+      "type": "memory-grid",
+      "title": "Memory Grid 3x3: Tìm Kho Báu Khu Vườn",
+      "topic": "Trí nhớ không gian Shichida",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-imgtrain-cloud-balloon",
+      "version": "1.0.0",
+      "type": "image-training",
+      "title": "Image Training: Khinh Khí Cầu Mây Hồng",
+      "topic": "Tưởng tượng sáng tạo & Thư giãn",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-audmem-garden-chain",
+      "version": "1.0.0",
+      "type": "auditory-memory",
+      "title": "Auditory Memory: Chuỗi 3 Từ Buổi Sáng",
+      "topic": "Trí nhớ thính giác",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-math-apples-add",
+      "version": "1.0.0",
+      "type": "visual-math",
+      "title": "Toán Trực Quan: Cộng Trái Cây (3 + 2)",
+      "topic": "Toán học mầm non vui",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-logic-odd-one",
+      "version": "1.0.0",
+      "type": "logic-thinking",
+      "title": "Tư Duy Logic: Tìm Vật Khác Nhóm",
+      "topic": "Phân loại & Quan sát logic",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-encyc-lotus",
+      "version": "1.0.0",
+      "type": "encyclopedia",
+      "title": "Bách Khoa Toàn Thư: Bí Mật Lá Sen",
+      "topic": "Khoa học tự nhiên quanh bé",
+      "ageGroups": [
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "bilingual",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-offscreen-sensory-leaf",
+      "version": "1.0.0",
+      "type": "offscreen-activity",
+      "title": "Ngoài Màn Hình: Chạm Quả Tươi & Ngửi Hương Thơm",
+      "topic": "Hoạt động giác quan cùng mẹ",
+      "ageGroups": [
+        "baby",
+        "explorer",
+        "little-kids"
+      ],
+      "level": 1,
+      "language": "vi",
+      "source": "published",
+      "packId": "official-starter-v1"
+    },
+    {
+      "id": "mc-official-dailyplan-w1d1",
+      "version": "1.0.0",
+      "type": "daily-plan",
+      "title": "Giáo Án Mẫu 5 Phút: Buổi Sáng Khu Vườn",
+      "topic": "Thiên nhiên & Trái cây",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "source": "published",
+      "packId": "official-starter-v1"
+    }
+  ]
+}

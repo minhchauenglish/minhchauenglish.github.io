@@ -1,0 +1,47 @@
+{
+  "id": "mc-sample-imgtrain-cloud-balloon",
+  "version": "1.0.0",
+  "type": "image-training",
+  "title": "Image Training: Khinh Khí Cầu Mây Hồng",
+  "topic": "Tưởng tượng sáng tạo & Thư giãn",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Nuôi dưỡng khả năng hình dung đa giác quan và sự bình an trong tâm trí bé.",
+  "content": "Bài luyện tưởng tượng 3 phút: bé nhắm mắt hít thở sâu và bay trên chiếc khinh khí cầu mây hồng.",
+  "parentGuide": "Mẹ đọc kịch bản bằng giọng trầm ấm, dừng 5 giây giữa mỗi câu để bé tự vẽ hình ảnh trong đầu.",
+  "childGuide": "Bé nhắm mắt nhẹ, hít một hơi thật sâu và cùng Mimi bay lên bầu trời nào!",
+  "imageRefs": [
+    "sample_mimi_star"
+  ],
+  "audioRefs": [
+    "audio_sample_intro"
+  ],
+  "recommendedMinutes": 3,
+  "tags": [
+    "shichida",
+    "image-training",
+    "imagination"
+  ],
+  "payload": {
+    "durationMinutes": 3,
+    "breathingCue": "Hít vào thật sâu như ngửi mùi hoa sen thơm... thở ra nhẹ nhàng như thổi đám mây trôi.",
+    "scriptSteps": [
+      "Trước mặt bé xuất hiện một chiếc khinh khí cầu màu hồng mềm mại như kẹo bông.",
+      "Bé bước lên giỏ mây ấm áp, khinh khí cầu bay lên cao ngắm hồ hoa sen xanh mướt bên dưới.",
+      "Gió mát khẽ chạm vào má, những ngôi sao vàng mỉm cười vẫy chào bé."
+    ],
+    "sensoryPrompts": [
+      "Bé thấy khinh khí cầu có màu gì lấp lánh nhất?",
+      "Bé ngửi thấy hương hoa hay hương trái cây chín?",
+      "Làn gió trên cao mát dịu thế nào?"
+    ],
+    "closingQuestion": "Chuyến bay hôm nay bé đã nhìn thấy điều gì thú vị nhất để kể cho mẹ nghe?",
+    "illustrationKey": "sample_mimi_star"
+  }
+}

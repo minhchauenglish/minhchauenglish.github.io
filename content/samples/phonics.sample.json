@@ -1,0 +1,85 @@
+{
+  "id": "mc-sample-phonics-sh",
+  "version": "1.0.0",
+  "type": "phonics",
+  "title": "Synthetic Phonics: Âm Đôi SH (/ʃ/)",
+  "topic": "Synthetic Phonics — Digraphs",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 2,
+  "language": "bilingual",
+  "learningGoal": "Bé phân biệt tên chữ cái S-H với âm đơn thuần /ʃ/ và tập ghép âm sh-i-p, sh-o-p.",
+  "content": "Khi chữ s và h đứng cạnh nhau tạo thành âm gió êm /ʃ/ như khi ta ra hiệu giữ im lặng \"shhh\".",
+  "parentGuide": "Mẹ đặt ngón trỏ lên môi làm động tác \"shhh\" dịu nhẹ, không đọc thêm tiếng \"ơ\" ở cuối âm.",
+  "childGuide": "Bé chu môi tròn và thổi luồng hơi nhẹ \"shhh\" giống sóng biển nhé!",
+  "imageRefs": [
+    "sample_mimi_star"
+  ],
+  "audioRefs": [
+    "phonics_sample_sh"
+  ],
+  "recommendedMinutes": 3,
+  "tags": [
+    "phonics",
+    "digraph",
+    "sh"
+  ],
+  "questions": [
+    {
+      "id": "q-phonics-sh",
+      "question": "Từ nào bắt đầu bằng âm /ʃ/ (sh)?",
+      "options": [
+        "ship",
+        "cat",
+        "dog"
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ \"ship\" (sh - i - p) bắt đầu bằng âm đôi sh."
+    }
+  ],
+  "payload": {
+    "grapheme": "sh",
+    "letterName": "S-H Digraph",
+    "pureSoundCue": "/ʃ/ — luồng hơi êm dài, không thêm nguyên âm \"ơ\"",
+    "ipa": "/ʃ/",
+    "mouthHintVi": "Chu nhẹ hai môi về phía trước, hai hàm răng khép hờ và đẩy hơi mềm ra ngoài.",
+    "exampleWord": "ship",
+    "exampleMeaningVi": "con tàu thủy",
+    "blendingWords": [
+      {
+        "word": "ship",
+        "segments": [
+          "sh",
+          "i",
+          "p"
+        ],
+        "meaningVi": "con tàu"
+      },
+      {
+        "word": "shop",
+        "segments": [
+          "sh",
+          "o",
+          "p"
+        ],
+        "meaningVi": "cửa hàng"
+      },
+      {
+        "word": "fish",
+        "segments": [
+          "f",
+          "i",
+          "sh"
+        ],
+        "meaningVi": "con cá"
+      }
+    ],
+    "isolatedSoundAudioId": "phonics_sample_sh",
+    "wordAudioId": "audio_sample_intro",
+    "illustrationKey": "sample_mimi_star"
+  }
+}

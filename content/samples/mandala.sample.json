@@ -1,0 +1,47 @@
+{
+  "id": "mc-sample-mandala-sunflower",
+  "version": "1.0.0",
+  "type": "mandala",
+  "title": "Mandala Trí Nhớ: Hoa Nắng 8 Vùng",
+  "topic": "Mandala não phải Shichida",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 2,
+  "language": "vi",
+  "learningGoal": "Phát triển trí nhớ màu sắc đối xứng và khả năng tập trung sâu cho trẻ.",
+  "content": "Mẫu Mandala gồm 2 vòng x 4 cánh (8 vùng màu) hài hòa với 4 sắc pastel tươi sáng.",
+  "parentGuide": "Cho bé nhìn mẫu Mandala 5 giây rồi chuyển sang chế độ tô lại từ trí nhớ.",
+  "childGuide": "Bé nhìn thật kỹ vị trí các màu rồi tô lại bông hoa Mandala nhé!",
+  "imageRefs": [],
+  "audioRefs": [],
+  "recommendedMinutes": 3,
+  "tags": [
+    "shichida",
+    "mandala"
+  ],
+  "payload": {
+    "rings": 2,
+    "sectors": 4,
+    "palette": [
+      "#F472B6",
+      "#FACC15",
+      "#38BDF8",
+      "#34D399"
+    ],
+    "targetColors": [
+      "#FACC15",
+      "#FACC15",
+      "#FACC15",
+      "#FACC15",
+      "#F472B6",
+      "#38BDF8",
+      "#F472B6",
+      "#34D399"
+    ],
+    "observationSeconds": 5
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "mc-sample-peg-numbers-1-4",
+  "version": "1.0.0",
+  "type": "peg-memory",
+  "title": "Peg Memory: Móc Số Kỳ Diệu 1–3",
+  "topic": "Trí nhớ móc số Shichida",
+  "ageGroups": [
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 2,
+  "language": "vi",
+  "learningGoal": "Gắn con số 1–3 với hình ảnh vần điệu dễ nhớ để làm nền tảng ghi nhớ danh sách dài.",
+  "content": "Mỗi con số tương ứng với một hình ảnh gợi vần giúp bé nhớ nhanh và lâu.",
+  "parentGuide": "Mẹ đọc nhịp vần của từng số, che lại và đố bé \"Số 2 là hình gì nhỉ?\".",
+  "childGuide": "Bé đọc vần thật vui để nhớ các móc số bí mật nhé!",
+  "imageRefs": [
+    "sample_lotus_garden",
+    "sample_mimi_star",
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [],
+  "recommendedMinutes": 3,
+  "tags": [
+    "shichida",
+    "peg-memory"
+  ],
+  "payload": {
+    "pegs": [
+      {
+        "number": 1,
+        "pegWord": "Bông Sen",
+        "rhymeCue": "Số 1 vươn cao như đài hoa sen",
+        "imageRef": "sample_lotus_garden",
+        "associatedItem": "Hồ nước sáng sớm"
+      },
+      {
+        "number": 2,
+        "pegWord": "Ngôi Sao",
+        "rhymeCue": "Số 2 lung linh ngôi sao mỉm cười",
+        "imageRef": "sample_mimi_star",
+        "associatedItem": "Bầu trời vàng nắng"
+      },
+      {
+        "number": 3,
+        "pegWord": "Giỏ Quả",
+        "rhymeCue": "Số 3 tròn xoe quả táo quả cam",
+        "imageRef": "sample_sunny_fruit",
+        "associatedItem": "Bữa sáng vui khỏe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "mc-sample-en-reading-sunny-park",
+  "version": "1.0.0",
+  "type": "english-reading",
+  "title": "Sunny Fruit Basket",
+  "topic": "Fruits & Morning Routine",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 1,
+  "language": "bilingual",
+  "learningGoal": "Help the child read simple rhythmic English sentences with clear Vietnamese meaning support.",
+  "content": "I see a red apple. I see a sweet orange. Mom and I share fresh fruit.",
+  "parentGuide": "Mẹ bấm nghe từng câu chậm rãi, đọc theo cùng bé rồi hỏi bé quả nào màu đỏ, quả nào màu cam.",
+  "childGuide": "Listen and point to each word as you read aloud!",
+  "imageRefs": [
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [
+    "audio_sample_intro"
+  ],
+  "recommendedMinutes": 3,
+  "tags": [
+    "english",
+    "reading",
+    "fruit"
+  ],
+  "questions": [
+    {
+      "id": "q-en-1",
+      "question": "What color is the apple in the story?",
+      "options": [
+        "Red",
+        "Blue",
+        "Purple"
+      ],
+      "correctIndex": 0,
+      "explanation": "The sentence says: \"I see a red apple.\""
+    }
+  ],
+  "payload": {
+    "words": [
+      "apple",
+      "orange",
+      "red",
+      "sweet",
+      "share"
+    ],
+    "sentences": [
+      "I see a red apple.",
+      "I see a sweet orange.",
+      "Mom and I share fresh fruit."
+    ],
+    "viTranslations": [
+      "Con nhìn thấy một quả táo đỏ.",
+      "Con nhìn thấy một quả cam ngọt.",
+      "Mẹ và con cùng chia sẻ trái cây tươi."
+    ],
+    "targetSounds": [
+      "/æ/",
+      "/r/",
+      "/ʃ/"
+    ],
+    "trickyWords": [
+      "I",
+      "see",
+      "the"
+    ],
+    "illustrationKey": "sample_sunny_fruit"
+  }
+}

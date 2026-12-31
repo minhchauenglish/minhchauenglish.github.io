@@ -1,0 +1,56 @@
+{
+  "id": "mc-sample-linking-picnic",
+  "version": "1.0.0",
+  "type": "linking-memory",
+  "title": "Linking Memory: Chuyến Dã Ngoại 4 Hình",
+  "topic": "Trí nhớ liên kết Shichida",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Kích hoạt trí nhớ não phải bằng cách liên kết 4 hình ảnh thành một câu chuyện hài hước.",
+  "content": "Liên kết Hoa Sen -> Ngôi Sao Mimi -> Quả Táo Đỏ -> Quả Cam Ngọt theo đúng thứ tự.",
+  "parentGuide": "Mẹ kể thật sinh động câu chuyện liên kết trong khi lật từng hình, sau đó để bé kể ngược lại thứ tự.",
+  "childGuide": "Bé tưởng tượng bộ phim vui nhộn trong đầu để nhớ cả 4 hình nhé!",
+  "imageRefs": [
+    "sample_lotus_garden",
+    "sample_mimi_star",
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [],
+  "recommendedMinutes": 3,
+  "tags": [
+    "shichida",
+    "linking-memory"
+  ],
+  "payload": {
+    "items": [
+      {
+        "label": "Hoa Sen Hồng",
+        "imageRef": "sample_lotus_garden",
+        "cue": "Nở bung trên mặt hồ"
+      },
+      {
+        "label": "Ngôi Sao Mimi",
+        "imageRef": "sample_mimi_star",
+        "cue": "Nhảy xuống đậu trên bông sen"
+      },
+      {
+        "label": "Quả Táo Đỏ",
+        "imageRef": "sample_sunny_fruit",
+        "cue": "Lăn tới rủ ngôi sao đi chơi"
+      },
+      {
+        "label": "Hồ Nước Xanh",
+        "imageRef": "sample_lotus_garden",
+        "cue": "Cả nhóm cùng ngắm sóng nước"
+      }
+    ],
+    "storyNarrative": "Một bông Hoa Sen hồng nở bừng, bỗng Ngôi Sao Mimi nhảy xuống ngồi lên cánh hoa, rồi Quả Táo Đỏ lăn tới rủ tất cả ra ngắm Hồ Nước Xanh mát!",
+    "revealSecondsPerItem": 2
+  }
+}

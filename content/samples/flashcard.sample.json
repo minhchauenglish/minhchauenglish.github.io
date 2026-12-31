@@ -1,0 +1,59 @@
+{
+  "id": "mc-sample-flashcard-lotus",
+  "version": "1.0.0",
+  "type": "flashcard",
+  "title": "Thẻ Học Song Ngữ: Hoa Sen (Lotus)",
+  "topic": "Thiên nhiên & Hoa cỏ",
+  "ageGroups": [
+    "explorer",
+    "little-kids",
+    "smart-kids",
+    "little-genius"
+  ],
+  "level": 1,
+  "language": "bilingual",
+  "learningGoal": "Giúp bé nhận diện hình ảnh Hoa Sen và gọi tên song ngữ Việt – Anh tự nhiên.",
+  "content": "Hoa sen mọc trên mặt hồ xanh mát, cánh hồng dịu nhẹ và tỏa hương thơm buổi sáng.",
+  "parentGuide": "Mẹ giơ thẻ 2 giây, đọc rõ \"Hoa sen — Lotus\", rồi chỉ cho bé thấy cánh hoa màu hồng và lá sen tròn xanh.",
+  "childGuide": "Bé nhìn bông hoa sen thật xinh và đọc to cùng mẹ nhé!",
+  "imageRefs": [
+    "sample_lotus_garden"
+  ],
+  "audioRefs": [
+    "audio_sample_intro"
+  ],
+  "recommendedMinutes": 2,
+  "tags": [
+    "thiên nhiên",
+    "hoa",
+    "bilingual"
+  ],
+  "questions": [
+    {
+      "id": "q-lotus-1",
+      "question": "Hoa sen thường mọc ở đâu nhỉ?",
+      "options": [
+        "Trên mặt hồ nước",
+        "Trên sa mạc cát",
+        "Trong tủ lạnh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hoa sen mọc trong hồ nước sạch và có chiếc lá tròn nổi trên mặt nước."
+    }
+  ],
+  "payload": {
+    "wordVi": "Hoa sen",
+    "wordEn": "Lotus",
+    "categoryId": "nature",
+    "categoryVi": "Thiên nhiên",
+    "categoryEn": "Nature",
+    "factVi": "Lá sen không thấm nước nên giọt sương lăn tròn như viên ngọc.",
+    "factEn": "Lotus leaves repel water so morning dewdrops roll like pearls.",
+    "illustrationKey": "sample_lotus_garden",
+    "palette": [
+      "#FCE7F3",
+      "#BE185D"
+    ],
+    "phonetic": "/ˈloʊ.təs/"
+  }
+}

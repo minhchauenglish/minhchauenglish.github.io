@@ -1,0 +1,1316 @@
+{
+  "manifest": {
+    "packId": "official-starter-v1",
+    "name": "Thư Viện Khởi Đầu Chính Thức V1 — Khu Vườn Minh Châu",
+    "version": "1.0.0",
+    "description": "Gói học liệu xuất bản chính thức gồm trọn bộ 20 dạng bài học song ngữ, hình minh họa an toàn và âm thanh mẫu sẵn sàng học offline.",
+    "author": "Học viện Minh Châu",
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "schemaVersion": "1.0",
+    "language": "bilingual",
+    "ageGroups": [
+      "baby",
+      "explorer",
+      "little-kids",
+      "smart-kids",
+      "little-genius",
+      "super-genius"
+    ],
+    "contentFiles": [
+      "items/flashcard.json",
+      "items/vietnamese-reading.json",
+      "items/english-reading.json",
+      "items/phonics.json",
+      "items/bilingual-dialogue.json",
+      "items/story.json",
+      "items/mind-map.json",
+      "items/linking-memory.json",
+      "items/story-memory.json",
+      "items/peg-memory.json",
+      "items/photo-memory.json",
+      "items/mandala.json",
+      "items/memory-grid.json",
+      "items/image-training.json",
+      "items/auditory-memory.json",
+      "items/visual-math.json",
+      "items/logic-thinking.json",
+      "items/encyclopedia.json",
+      "items/offscreen-activity.json",
+      "items/daily-plan.json"
+    ],
+    "assetBaseUrl": "/content/packs/official-starter-v1"
+  },
+  "items": [
+    {
+      "id": "mc-official-flashcard-lotus",
+      "version": "1.0.0",
+      "type": "flashcard",
+      "title": "Thẻ Học Song Ngữ: Hoa Sen (Lotus)",
+      "topic": "Thiên nhiên & Hoa cỏ",
+      "ageGroups": [
+        "explorer",
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "learningGoal": "Giúp bé nhận diện hình ảnh Hoa Sen và gọi tên song ngữ Việt – Anh tự nhiên.",
+      "content": "Hoa sen mọc trên mặt hồ xanh mát, cánh hồng dịu nhẹ và tỏa hương thơm buổi sáng.",
+      "parentGuide": "Mẹ giơ thẻ 2 giây, đọc rõ \"Hoa sen — Lotus\", rồi chỉ cho bé thấy cánh hoa màu hồng và lá sen tròn xanh.",
+      "childGuide": "Bé nhìn bông hoa sen thật xinh và đọc to cùng mẹ nhé!",
+      "imageRefs": [
+        "sample_lotus_garden"
+      ],
+      "audioRefs": [
+        "audio_sample_intro"
+      ],
+      "recommendedMinutes": 2,
+      "tags": [
+        "thiên nhiên",
+        "hoa",
+        "bilingual"
+      ],
+      "questions": [
+        {
+          "id": "q-lotus-1",
+          "question": "Hoa sen thường mọc ở đâu nhỉ?",
+          "options": [
+            "Trên mặt hồ nước",
+            "Trên sa mạc cát",
+            "Trong tủ lạnh"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hoa sen mọc trong hồ nước sạch và có chiếc lá tròn nổi trên mặt nước."
+        }
+      ],
+      "payload": {
+        "wordVi": "Hoa sen",
+        "wordEn": "Lotus",
+        "categoryId": "nature",
+        "categoryVi": "Thiên nhiên",
+        "categoryEn": "Nature",
+        "factVi": "Lá sen không thấm nước nên giọt sương lăn tròn như viên ngọc.",
+        "factEn": "Lotus leaves repel water so morning dewdrops roll like pearls.",
+        "illustrationKey": "sample_lotus_garden",
+        "palette": [
+          "#FCE7F3",
+          "#BE185D"
+        ],
+        "phonetic": "/ˈloʊ.təs/"
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-vi-reading-vuon-sang",
+      "version": "1.0.0",
+      "type": "vietnamese-reading",
+      "title": "Khu Vườn Buổi Sáng",
+      "topic": "Gia đình & Thiên nhiên",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Bé nhận mặt chữ cái đơn giản, tập ghép vần nhẹ nhàng và đọc thành câu ngắn 4–6 tiếng.",
+      "content": "Buổi sáng nắng lên vàng tươi. Bé và mẹ ra vườn tưới hoa sen. Chim nhỏ hót líu lo trên cành.",
+      "parentGuide": "Mẹ chỉ tay từng tiếng theo nhịp chậm, khuyến khích bé đọc lại cụm từ quen thuộc như \"hoa sen\", \"nắng vàng\".",
+      "childGuide": "Bé chỉ tay theo từng chữ và đọc vang cùng mẹ nhé!",
+      "imageRefs": [
+        "sample_lotus_garden"
+      ],
+      "audioRefs": [
+        "audio_sample_intro"
+      ],
+      "recommendedMinutes": 3,
+      "tags": [
+        "đọc sớm",
+        "tiếng Việt",
+        "vườn"
+      ],
+      "questions": [
+        {
+          "id": "q-vi-1",
+          "question": "Buổi sáng bé và mẹ ra vườn làm gì?",
+          "options": [
+            "Tưới hoa sen",
+            "Ngủ trưa",
+            "Xem phim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Trong bài đọc có câu: Bé và mẹ ra vườn tưới hoa sen."
+        }
+      ],
+      "payload": {
+        "words": [
+          "nắng vàng",
+          "hoa sen",
+          "khu vườn",
+          "chim nhỏ"
+        ],
+        "sentences": [
+          "Buổi sáng nắng lên vàng tươi.",
+          "Bé và mẹ ra vườn tưới hoa sen.",
+          "Chim nhỏ hót líu lo trên cành."
+        ],
+        "targetLetters": [
+          "n",
+          "h",
+          "s",
+          "v"
+        ],
+        "toneFocus": [
+          "sắc",
+          "huyền",
+          "hỏi"
+        ],
+        "syllableBreakdown": [
+          {
+            "word": "nắng",
+            "syllables": [
+              "n",
+              "ăng",
+              "sắc"
+            ]
+          },
+          {
+            "word": "sen",
+            "syllables": [
+              "s",
+              "en"
+            ]
+          },
+          {
+            "word": "vườn",
+            "syllables": [
+              "v",
+              "ươn",
+              "huyền"
+            ]
+          }
+        ],
+        "illustrationKey": "sample_lotus_garden"
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-en-reading-sunny-park",
+      "version": "1.0.0",
+      "type": "english-reading",
+      "title": "Sunny Fruit Basket",
+      "topic": "Fruits & Morning Routine",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "learningGoal": "Help the child read simple rhythmic English sentences with clear Vietnamese meaning support.",
+      "content": "I see a red apple. I see a sweet orange. Mom and I share fresh fruit.",
+      "parentGuide": "Mẹ bấm nghe từng câu chậm rãi, đọc theo cùng bé rồi hỏi bé quả nào màu đỏ, quả nào màu cam.",
+      "childGuide": "Listen and point to each word as you read aloud!",
+      "imageRefs": [
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [
+        "audio_sample_intro"
+      ],
+      "recommendedMinutes": 3,
+      "tags": [
+        "english",
+        "reading",
+        "fruit"
+      ],
+      "questions": [
+        {
+          "id": "q-en-1",
+          "question": "What color is the apple in the story?",
+          "options": [
+            "Red",
+            "Blue",
+            "Purple"
+          ],
+          "correctIndex": 0,
+          "explanation": "The sentence says: \"I see a red apple.\""
+        }
+      ],
+      "payload": {
+        "words": [
+          "apple",
+          "orange",
+          "red",
+          "sweet",
+          "share"
+        ],
+        "sentences": [
+          "I see a red apple.",
+          "I see a sweet orange.",
+          "Mom and I share fresh fruit."
+        ],
+        "viTranslations": [
+          "Con nhìn thấy một quả táo đỏ.",
+          "Con nhìn thấy một quả cam ngọt.",
+          "Mẹ và con cùng chia sẻ trái cây tươi."
+        ],
+        "targetSounds": [
+          "/æ/",
+          "/r/",
+          "/ʃ/"
+        ],
+        "trickyWords": [
+          "I",
+          "see",
+          "the"
+        ],
+        "illustrationKey": "sample_sunny_fruit"
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-phonics-sh",
+      "version": "1.0.0",
+      "type": "phonics",
+      "title": "Synthetic Phonics: Âm Đôi SH (/ʃ/)",
+      "topic": "Synthetic Phonics — Digraphs",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "bilingual",
+      "learningGoal": "Bé phân biệt tên chữ cái S-H với âm đơn thuần /ʃ/ và tập ghép âm sh-i-p, sh-o-p.",
+      "content": "Khi chữ s và h đứng cạnh nhau tạo thành âm gió êm /ʃ/ như khi ta ra hiệu giữ im lặng \"shhh\".",
+      "parentGuide": "Mẹ đặt ngón trỏ lên môi làm động tác \"shhh\" dịu nhẹ, không đọc thêm tiếng \"ơ\" ở cuối âm.",
+      "childGuide": "Bé chu môi tròn và thổi luồng hơi nhẹ \"shhh\" giống sóng biển nhé!",
+      "imageRefs": [
+        "sample_mimi_star"
+      ],
+      "audioRefs": [
+        "phonics_sample_sh"
+      ],
+      "recommendedMinutes": 3,
+      "tags": [
+        "phonics",
+        "digraph",
+        "sh"
+      ],
+      "questions": [
+        {
+          "id": "q-phonics-sh",
+          "question": "Từ nào bắt đầu bằng âm /ʃ/ (sh)?",
+          "options": [
+            "ship",
+            "cat",
+            "dog"
+          ],
+          "correctIndex": 0,
+          "explanation": "Từ \"ship\" (sh - i - p) bắt đầu bằng âm đôi sh."
+        }
+      ],
+      "payload": {
+        "grapheme": "sh",
+        "letterName": "S-H Digraph",
+        "pureSoundCue": "/ʃ/ — luồng hơi êm dài, không thêm nguyên âm \"ơ\"",
+        "ipa": "/ʃ/",
+        "mouthHintVi": "Chu nhẹ hai môi về phía trước, hai hàm răng khép hờ và đẩy hơi mềm ra ngoài.",
+        "exampleWord": "ship",
+        "exampleMeaningVi": "con tàu thủy",
+        "blendingWords": [
+          {
+            "word": "ship",
+            "segments": [
+              "sh",
+              "i",
+              "p"
+            ],
+            "meaningVi": "con tàu"
+          },
+          {
+            "word": "shop",
+            "segments": [
+              "sh",
+              "o",
+              "p"
+            ],
+            "meaningVi": "cửa hàng"
+          },
+          {
+            "word": "fish",
+            "segments": [
+              "f",
+              "i",
+              "sh"
+            ],
+            "meaningVi": "con cá"
+          }
+        ],
+        "isolatedSoundAudioId": "phonics_sample_sh",
+        "wordAudioId": "audio_sample_intro",
+        "illustrationKey": "sample_mimi_star"
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-dialogue-breakfast",
+      "version": "1.0.0",
+      "type": "bilingual-dialogue",
+      "title": "Hội Thoại Song Ngữ: Chia Sẻ Trái Cây",
+      "topic": "Giao tiếp hằng ngày cùng mẹ",
+      "ageGroups": [
+        "explorer",
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "learningGoal": "Luyện mẫu câu giao tiếp tự nhiên khi ăn trái cây giữa mẹ và bé.",
+      "content": "Đoạn hội thoại 4 lượt ngắn giúp mẹ nói tiếng Anh cùng bé ngay trong bữa ăn nhẹ.",
+      "parentGuide": "Mẹ đóng vai Mom, bé đóng vai Child. Cả hai đổi vai sau khi nghe một lượt.",
+      "childGuide": "Bé nghe mẹ hỏi rồi trả lời thật vui bằng cả tiếng Anh và tiếng Việt nhé!",
+      "imageRefs": [
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [
+        "audio_sample_intro"
+      ],
+      "recommendedMinutes": 3,
+      "tags": [
+        "dialogue",
+        "bilingual",
+        "daily"
+      ],
+      "payload": {
+        "situation": "Morning fruit snack at the kitchen table",
+        "turns": [
+          {
+            "speaker": "mom",
+            "en": "Good morning, sweetheart! Would you like an apple or an orange?",
+            "vi": "Chào buổi sáng con yêu! Con muốn ăn táo hay cam nào?",
+            "audioRef": "audio_sample_intro"
+          },
+          {
+            "speaker": "child",
+            "en": "I would like a red apple, please!",
+            "vi": "Con muốn một quả táo đỏ ạ!"
+          },
+          {
+            "speaker": "mom",
+            "en": "Here you are. It is crunchy and sweet.",
+            "vi": "Của con đây. Quả táo giòn và ngọt lắm."
+          },
+          {
+            "speaker": "child",
+            "en": "Thank you, Mom! Let us share together.",
+            "vi": "Con cảm ơn mẹ! Mẹ con mình cùng ăn chung nhé."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "en": "Would you like...?",
+            "vi": "Con có muốn... không?"
+          },
+          {
+            "en": "Thank you, Mom!",
+            "vi": "Con cảm ơn mẹ!"
+          }
+        ]
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-story-mimi-garden",
+      "version": "1.0.0",
+      "type": "story",
+      "title": "Truyện Kể: Mimi Chăm Sóc Hồ Sen",
+      "topic": "Thiên nhiên & Lòng yêu thương",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "learningGoal": "Phát triển vốn từ kể chuyện, trí tưởng tượng và thói quen yêu thiên nhiên.",
+      "content": "Câu chuyện 3 trang về bé Mimi tưới nước cho hồ sen nhỏ và đón ánh nắng ban mai.",
+      "parentGuide": "Mẹ đọc chậm từng trang, dừng lại chỉ tranh để bé đoán chuyện gì sẽ xảy ra ở trang tiếp theo.",
+      "childGuide": "Bé lật từng trang truyện và nghe câu chuyện của bạn Mimi nhé!",
+      "imageRefs": [
+        "sample_lotus_garden",
+        "sample_mimi_star",
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [
+        "audio_sample_intro"
+      ],
+      "recommendedMinutes": 4,
+      "tags": [
+        "story",
+        "mimi",
+        "nature"
+      ],
+      "questions": [
+        {
+          "id": "q-story-mimi",
+          "question": "Mimi nhìn thấy điều gì lấp lánh trên lá sen?",
+          "options": [
+            "Giọt sương mai",
+            "Chiếc xe tải",
+            "Đôi giày"
+          ],
+          "correctIndex": 0,
+          "explanation": "Trên chiếc lá sen xanh có những giọt sương mai tròn xoe lấp lánh."
+        }
+      ],
+      "payload": {
+        "coverImageRef": "sample_lotus_garden",
+        "targetSounds": [
+          "s",
+          "m"
+        ],
+        "trickyWords": [
+          "the",
+          "morning"
+        ],
+        "pages": [
+          {
+            "pageNumber": 1,
+            "text": "Sáng sớm, Mimi mang bình tưới nhỏ ra ngắm hồ sen hồng trước sân.",
+            "translationVi": "Early in the morning, Mimi walks out to admire the pink lotus pond.",
+            "imageRef": "sample_lotus_garden",
+            "audioRef": "audio_sample_intro"
+          },
+          {
+            "pageNumber": 2,
+            "text": "Trên chiếc lá sen xanh tròn có những giọt sương mai lấp lánh như ngôi sao nhỏ.",
+            "translationVi": "On the round green leaf, morning dewdrops sparkle like tiny stars.",
+            "imageRef": "sample_mimi_star"
+          },
+          {
+            "pageNumber": 3,
+            "text": "Mimi mỉm cười hái táo đỏ và cam ngọt mang vào mời mẹ cùng ăn sáng.",
+            "translationVi": "Mimi smiles and brings red apples and sweet oranges to share breakfast with Mom.",
+            "imageRef": "sample_sunny_fruit"
+          }
+        ]
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-mindmap-fruits",
+      "version": "1.0.0",
+      "type": "mind-map",
+      "title": "Sơ Đồ Tư Duy: Thế Giới Trái Cây",
+      "topic": "Tư duy phân loại & Từ vựng",
+      "ageGroups": [
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "bilingual",
+      "learningGoal": "Giúp bé hệ thống hóa kiến thức về trái cây theo màu sắc, hương vị và lợi ích sức khỏe.",
+      "content": "Sơ đồ tư duy 3 nhánh chính khám phá Màu sắc, Hương vị và Vitamin của trái cây tươi.",
+      "parentGuide": "Mẹ bấm mở từng nhánh, cùng bé đọc từ khóa và kể thêm 1 loại quả bé thích ở nhà.",
+      "childGuide": "Bé chạm vào từng nhánh màu sắc để khám phá bí mật của trái cây nhé!",
+      "imageRefs": [
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [],
+      "recommendedMinutes": 4,
+      "tags": [
+        "mind-map",
+        "fruits",
+        "thinking"
+      ],
+      "payload": {
+        "centralTopic": "Trái Cây Tươi (Fresh Fruits)",
+        "centralImageRef": "sample_sunny_fruit",
+        "branches": [
+          {
+            "id": "br-color",
+            "label": "Màu sắc rực rỡ",
+            "color": "#EF4444",
+            "note": "Mỗi màu trái cây mang một nhóm dưỡng chất riêng.",
+            "children": [
+              {
+                "id": "c-red",
+                "label": "Đỏ: Táo, Dâu tây",
+                "detail": "Tốt cho trái tim khỏe mạnh."
+              },
+              {
+                "id": "c-orange",
+                "label": "Cam: Cam, Xoài",
+                "detail": "Giúp đôi mắt sáng tinh anh."
+              }
+            ]
+          },
+          {
+            "id": "br-taste",
+            "label": "Hương vị tự nhiên",
+            "color": "#F59E0B",
+            "note": "Bé nhận biết vị ngọt, chua dịu và độ giòn.",
+            "children": [
+              {
+                "id": "c-sweet",
+                "label": "Ngọt giòn: Táo đỏ",
+                "detail": "Nhai giòn rụm rất vui tai."
+              },
+              {
+                "id": "c-juicy",
+                "label": "Mọng nước: Cam tươi",
+                "detail": "Vắt nước cam thơm mát."
+              }
+            ]
+          },
+          {
+            "id": "br-benefit",
+            "label": "Lợi ích cho bé",
+            "color": "#10B981",
+            "note": "Ăn trái cây mỗi ngày giúp bé cao lớn.",
+            "children": [
+              {
+                "id": "c-vitc",
+                "label": "Tăng sức đề kháng",
+                "detail": "Giàu Vitamin C tự nhiên."
+              },
+              {
+                "id": "c-energy",
+                "label": "Năng lượng vui chơi",
+                "detail": "Giúp bé tỉnh táo và vui vẻ."
+              }
+            ]
+          }
+        ]
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-linking-picnic",
+      "version": "1.0.0",
+      "type": "linking-memory",
+      "title": "Linking Memory: Chuyến Dã Ngoại 4 Hình",
+      "topic": "Trí nhớ liên kết Shichida",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Kích hoạt trí nhớ não phải bằng cách liên kết 4 hình ảnh thành một câu chuyện hài hước.",
+      "content": "Liên kết Hoa Sen -> Ngôi Sao Mimi -> Quả Táo Đỏ -> Quả Cam Ngọt theo đúng thứ tự.",
+      "parentGuide": "Mẹ kể thật sinh động câu chuyện liên kết trong khi lật từng hình, sau đó để bé kể ngược lại thứ tự.",
+      "childGuide": "Bé tưởng tượng bộ phim vui nhộn trong đầu để nhớ cả 4 hình nhé!",
+      "imageRefs": [
+        "sample_lotus_garden",
+        "sample_mimi_star",
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [],
+      "recommendedMinutes": 3,
+      "tags": [
+        "shichida",
+        "linking-memory"
+      ],
+      "payload": {
+        "items": [
+          {
+            "label": "Hoa Sen Hồng",
+            "imageRef": "sample_lotus_garden",
+            "cue": "Nở bung trên mặt hồ"
+          },
+          {
+            "label": "Ngôi Sao Mimi",
+            "imageRef": "sample_mimi_star",
+            "cue": "Nhảy xuống đậu trên bông sen"
+          },
+          {
+            "label": "Quả Táo Đỏ",
+            "imageRef": "sample_sunny_fruit",
+            "cue": "Lăn tới rủ ngôi sao đi chơi"
+          },
+          {
+            "label": "Hồ Nước Xanh",
+            "imageRef": "sample_lotus_garden",
+            "cue": "Cả nhóm cùng ngắm sóng nước"
+          }
+        ],
+        "storyNarrative": "Một bông Hoa Sen hồng nở bừng, bỗng Ngôi Sao Mimi nhảy xuống ngồi lên cánh hoa, rồi Quả Táo Đỏ lăn tới rủ tất cả ra ngắm Hồ Nước Xanh mát!",
+        "revealSecondsPerItem": 2
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-storymem-butterfly",
+      "version": "1.0.0",
+      "type": "story-memory",
+      "title": "Story Memory: Sắp Xếp 3 Cảnh Khu Vườn",
+      "topic": "Trí nhớ trình tự câu chuyện",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Rèn trí nhớ chuỗi sự kiện và khả năng kể lại mạch chuyện theo đúng thứ tự thời gian.",
+      "content": "Bé quan sát 3 cảnh liên tiếp của buổi sáng rồi sắp xếp lại đúng trình tự từ đầu đến cuối.",
+      "parentGuide": "Mẹ đọc chú thích ở mỗi cảnh rồi nhấn bắt đầu sắp xếp để bé chọn cảnh 1, 2, 3.",
+      "childGuide": "Bé nhớ xem chuyện gì xảy ra trước, chuyện gì xảy ra sau nhé!",
+      "imageRefs": [
+        "sample_lotus_garden",
+        "sample_mimi_star",
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [],
+      "recommendedMinutes": 3,
+      "tags": [
+        "shichida",
+        "story-memory"
+      ],
+      "payload": {
+        "scenes": [
+          {
+            "order": 1,
+            "caption": "Mặt trời mọc chiếu sáng hồ hoa sen hồng.",
+            "imageRef": "sample_lotus_garden"
+          },
+          {
+            "order": 2,
+            "caption": "Ngôi sao vui vẻ chào buổi sáng trong vườn.",
+            "imageRef": "sample_mimi_star"
+          },
+          {
+            "order": 3,
+            "caption": "Giỏ táo đỏ và cam ngọt sẵn sàng cho bữa sáng.",
+            "imageRef": "sample_sunny_fruit"
+          }
+        ],
+        "recallPrompt": "Bé hãy chọn đúng thứ tự 3 cảnh buổi sáng từ lúc nắng lên đến bữa ăn nhé!"
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-peg-numbers-1-4",
+      "version": "1.0.0",
+      "type": "peg-memory",
+      "title": "Peg Memory: Móc Số Kỳ Diệu 1–3",
+      "topic": "Trí nhớ móc số Shichida",
+      "ageGroups": [
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "vi",
+      "learningGoal": "Gắn con số 1–3 với hình ảnh vần điệu dễ nhớ để làm nền tảng ghi nhớ danh sách dài.",
+      "content": "Mỗi con số tương ứng với một hình ảnh gợi vần giúp bé nhớ nhanh và lâu.",
+      "parentGuide": "Mẹ đọc nhịp vần của từng số, che lại và đố bé \"Số 2 là hình gì nhỉ?\".",
+      "childGuide": "Bé đọc vần thật vui để nhớ các móc số bí mật nhé!",
+      "imageRefs": [
+        "sample_lotus_garden",
+        "sample_mimi_star",
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [],
+      "recommendedMinutes": 3,
+      "tags": [
+        "shichida",
+        "peg-memory"
+      ],
+      "payload": {
+        "pegs": [
+          {
+            "number": 1,
+            "pegWord": "Bông Sen",
+            "rhymeCue": "Số 1 vươn cao như đài hoa sen",
+            "imageRef": "sample_lotus_garden",
+            "associatedItem": "Hồ nước sáng sớm"
+          },
+          {
+            "number": 2,
+            "pegWord": "Ngôi Sao",
+            "rhymeCue": "Số 2 lung linh ngôi sao mỉm cười",
+            "imageRef": "sample_mimi_star",
+            "associatedItem": "Bầu trời vàng nắng"
+          },
+          {
+            "number": 3,
+            "pegWord": "Giỏ Quả",
+            "rhymeCue": "Số 3 tròn xoe quả táo quả cam",
+            "imageRef": "sample_sunny_fruit",
+            "associatedItem": "Bữa sáng vui khỏe"
+          }
+        ]
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-photomem-garden",
+      "version": "1.0.0",
+      "type": "photo-memory",
+      "title": "Photo Memory: Chụp Ảnh Hồ Hoa Sen",
+      "topic": "Trí nhớ chụp ảnh Shichida",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Luyện khả năng chụp toàn cảnh bức tranh bằng mắt trong vài giây và nhớ lại chi tiết màu sắc, vị trí.",
+      "content": "Bé quan sát tranh Hồ Hoa Sen trong 6 giây, sau đó trả lời các chi tiết vừa nhìn thấy.",
+      "parentGuide": "Mẹ nhắc bé nhìn bao quát toàn bức tranh như một chiếc máy ảnh, không cần đếm căng thẳng.",
+      "childGuide": "Tách! Bé chụp bức tranh vào tâm trí trong 6 giây nhé!",
+      "imageRefs": [
+        "sample_lotus_garden"
+      ],
+      "audioRefs": [],
+      "recommendedMinutes": 3,
+      "tags": [
+        "shichida",
+        "photo-memory"
+      ],
+      "questions": [
+        {
+          "id": "q-photo-1",
+          "question": "Mặt trời màu vàng nằm ở góc nào của bức tranh?",
+          "options": [
+            "Góc trên bên phải",
+            "Góc dưới bên trái",
+            "Ở giữa hồ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mặt trời tròn màu vàng tỏa sáng ở góc trên bên phải bức tranh."
+        }
+      ],
+      "payload": {
+        "sceneImageRef": "sample_lotus_garden",
+        "sceneDescription": "Hồ nước xanh có một bông hoa sen hồng nở trên chiếc lá sen xanh và ông mặt trời vàng ở góc trên bên phải.",
+        "observationSeconds": 6,
+        "details": [
+          {
+            "label": "Bông hoa sen hồng",
+            "positionHint": "Chính giữa hồ",
+            "color": "Hồng",
+            "count": 1
+          },
+          {
+            "label": "Ông mặt trời",
+            "positionHint": "Góc trên bên phải",
+            "color": "Vàng",
+            "count": 1
+          },
+          {
+            "label": "Nhụy hoa",
+            "positionHint": "Giữa bông sen",
+            "color": "Vàng",
+            "count": 1
+          }
+        ]
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-mandala-sunflower",
+      "version": "1.0.0",
+      "type": "mandala",
+      "title": "Mandala Trí Nhớ: Hoa Nắng 8 Vùng",
+      "topic": "Mandala não phải Shichida",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "vi",
+      "learningGoal": "Phát triển trí nhớ màu sắc đối xứng và khả năng tập trung sâu cho trẻ.",
+      "content": "Mẫu Mandala gồm 2 vòng x 4 cánh (8 vùng màu) hài hòa với 4 sắc pastel tươi sáng.",
+      "parentGuide": "Cho bé nhìn mẫu Mandala 5 giây rồi chuyển sang chế độ tô lại từ trí nhớ.",
+      "childGuide": "Bé nhìn thật kỹ vị trí các màu rồi tô lại bông hoa Mandala nhé!",
+      "imageRefs": [],
+      "audioRefs": [],
+      "recommendedMinutes": 3,
+      "tags": [
+        "shichida",
+        "mandala"
+      ],
+      "payload": {
+        "rings": 2,
+        "sectors": 4,
+        "palette": [
+          "#F472B6",
+          "#FACC15",
+          "#38BDF8",
+          "#34D399"
+        ],
+        "targetColors": [
+          "#FACC15",
+          "#FACC15",
+          "#FACC15",
+          "#FACC15",
+          "#F472B6",
+          "#38BDF8",
+          "#F472B6",
+          "#34D399"
+        ],
+        "observationSeconds": 5
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-grid-fruit-3x3",
+      "version": "1.0.0",
+      "type": "memory-grid",
+      "title": "Memory Grid 3x3: Tìm Kho Báu Khu Vườn",
+      "topic": "Trí nhớ không gian Shichida",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Rèn trí nhớ vị trí không gian trên lưới 3x3 với 3 ô mục tiêu thân thiện.",
+      "content": "Quan sát 3 ô có hình trong bảng 3x3 trong 5 giây rồi chạm lại đúng vị trí các ô đó.",
+      "parentGuide": "Mẹ khen ngợi khi bé nhớ đúng từng ô và cho phép xem lại nếu bé muốn thử lần nữa.",
+      "childGuide": "Bé nhớ vị trí 3 ô phát sáng rồi chạm mở kho báu nhé!",
+      "imageRefs": [
+        "sample_lotus_garden",
+        "sample_mimi_star",
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [],
+      "recommendedMinutes": 3,
+      "tags": [
+        "shichida",
+        "memory-grid"
+      ],
+      "payload": {
+        "gridSize": 3,
+        "revealSeconds": 5,
+        "cells": [
+          {
+            "index": 0,
+            "label": "Hoa Sen",
+            "imageRef": "sample_lotus_garden",
+            "color": "#FCE7F3"
+          },
+          {
+            "index": 4,
+            "label": "Ngôi Sao",
+            "imageRef": "sample_mimi_star",
+            "color": "#FEF3C7"
+          },
+          {
+            "index": 8,
+            "label": "Trái Cây",
+            "imageRef": "sample_sunny_fruit",
+            "color": "#ECFDF5"
+          }
+        ]
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-imgtrain-cloud-balloon",
+      "version": "1.0.0",
+      "type": "image-training",
+      "title": "Image Training: Khinh Khí Cầu Mây Hồng",
+      "topic": "Tưởng tượng sáng tạo & Thư giãn",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Nuôi dưỡng khả năng hình dung đa giác quan và sự bình an trong tâm trí bé.",
+      "content": "Bài luyện tưởng tượng 3 phút: bé nhắm mắt hít thở sâu và bay trên chiếc khinh khí cầu mây hồng.",
+      "parentGuide": "Mẹ đọc kịch bản bằng giọng trầm ấm, dừng 5 giây giữa mỗi câu để bé tự vẽ hình ảnh trong đầu.",
+      "childGuide": "Bé nhắm mắt nhẹ, hít một hơi thật sâu và cùng Mimi bay lên bầu trời nào!",
+      "imageRefs": [
+        "sample_mimi_star"
+      ],
+      "audioRefs": [
+        "audio_sample_intro"
+      ],
+      "recommendedMinutes": 3,
+      "tags": [
+        "shichida",
+        "image-training",
+        "imagination"
+      ],
+      "payload": {
+        "durationMinutes": 3,
+        "breathingCue": "Hít vào thật sâu như ngửi mùi hoa sen thơm... thở ra nhẹ nhàng như thổi đám mây trôi.",
+        "scriptSteps": [
+          "Trước mặt bé xuất hiện một chiếc khinh khí cầu màu hồng mềm mại như kẹo bông.",
+          "Bé bước lên giỏ mây ấm áp, khinh khí cầu bay lên cao ngắm hồ hoa sen xanh mướt bên dưới.",
+          "Gió mát khẽ chạm vào má, những ngôi sao vàng mỉm cười vẫy chào bé."
+        ],
+        "sensoryPrompts": [
+          "Bé thấy khinh khí cầu có màu gì lấp lánh nhất?",
+          "Bé ngửi thấy hương hoa hay hương trái cây chín?",
+          "Làn gió trên cao mát dịu thế nào?"
+        ],
+        "closingQuestion": "Chuyến bay hôm nay bé đã nhìn thấy điều gì thú vị nhất để kể cho mẹ nghe?",
+        "illustrationKey": "sample_mimi_star"
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-audmem-garden-chain",
+      "version": "1.0.0",
+      "type": "auditory-memory",
+      "title": "Auditory Memory: Chuỗi 3 Từ Buổi Sáng",
+      "topic": "Trí nhớ thính giác",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Luyện khả năng lắng nghe chăm chú và ghi nhớ chính xác chuỗi 3 từ theo đúng thứ tự.",
+      "content": "Bé nghe lần lượt 3 từ: Hoa sen — Ngôi sao — Táo đỏ, sau đó chọn lại theo đúng thứ tự nghe được.",
+      "parentGuide": "Mẹ bấm phát chuỗi âm thanh một lần, giữ không gian yên tĩnh để bé tập trung lắng nghe.",
+      "childGuide": "Bé lắng tai nghe thật tinh rồi chọn đúng thứ tự 3 từ vừa nghe nhé!",
+      "imageRefs": [
+        "sample_lotus_garden",
+        "sample_mimi_star",
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [
+        "audio_sample_intro"
+      ],
+      "recommendedMinutes": 3,
+      "tags": [
+        "shichida",
+        "auditory-memory"
+      ],
+      "payload": {
+        "mode": "word-sequence",
+        "sequence": [
+          {
+            "label": "Hoa sen",
+            "spokenText": "Hoa sen",
+            "imageRef": "sample_lotus_garden"
+          },
+          {
+            "label": "Ngôi sao",
+            "spokenText": "Ngôi sao",
+            "imageRef": "sample_mimi_star"
+          },
+          {
+            "label": "Táo đỏ",
+            "spokenText": "Táo đỏ",
+            "imageRef": "sample_sunny_fruit"
+          }
+        ],
+        "distractors": [
+          "Chiếc dù",
+          "Quả bóng"
+        ],
+        "pauseMs": 850
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-math-apples-add",
+      "version": "1.0.0",
+      "type": "visual-math",
+      "title": "Toán Trực Quan: Cộng Trái Cây (3 + 2)",
+      "topic": "Toán học mầm non vui",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Giúp bé hiểu bản chất phép cộng qua hình ảnh trực quan cụ thể thay vì học vẹt.",
+      "content": "Mẹ có 3 quả táo đỏ, bé hái thêm 2 quả nữa. Hỏi cả hai mẹ con có tất cả bao nhiêu quả táo?",
+      "parentGuide": "Mẹ cho bé đếm chấm/trái cây bên trái (3), đếm tiếp bên phải (4, 5) để tự tìm ra kết quả.",
+      "childGuide": "Bé đếm thật vui hai nhóm trái cây rồi chọn con số đúng nhé!",
+      "imageRefs": [
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [],
+      "recommendedMinutes": 3,
+      "tags": [
+        "math",
+        "addition",
+        "visual"
+      ],
+      "payload": {
+        "mathKind": "addition",
+        "leftValue": 3,
+        "rightValue": 2,
+        "operator": "+",
+        "answer": 5,
+        "objectLabel": "quả táo",
+        "objectImageRef": "sample_sunny_fruit",
+        "choices": [
+          4,
+          5,
+          6
+        ],
+        "visualHintVi": "Đếm 3 quả bên trái rồi đếm tiếp thêm 2 quả bên phải: 3... 4, 5!"
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-logic-odd-one",
+      "version": "1.0.0",
+      "type": "logic-thinking",
+      "title": "Tư Duy Logic: Tìm Vật Khác Nhóm",
+      "topic": "Phân loại & Quan sát logic",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids",
+        "little-genius"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Phát triển kỹ năng quan sát điểm chung và tìm ra phần tử không thuộc cùng nhóm.",
+      "content": "Trong 3 thẻ dưới đây có 2 loại trái cây ăn được và 1 ngôi sao trên bầu trời. Vật nào khác nhóm?",
+      "parentGuide": "Hỏi bé lý do vì sao bé chọn thẻ đó để khuyến khích khả năng diễn đạt tư duy.",
+      "childGuide": "Bé tinh mắt tìm xem bạn nào không phải là trái cây nhé!",
+      "imageRefs": [
+        "sample_sunny_fruit",
+        "sample_mimi_star"
+      ],
+      "audioRefs": [],
+      "recommendedMinutes": 3,
+      "tags": [
+        "logic",
+        "odd-one-out"
+      ],
+      "payload": {
+        "logicKind": "odd-one-out",
+        "promptVi": "Trong 3 thẻ sau, thẻ nào KHÔNG thuộc nhóm Trái cây?",
+        "items": [
+          {
+            "id": "item-apple",
+            "label": "Quả Táo Đỏ",
+            "imageRef": "sample_sunny_fruit",
+            "group": "fruit"
+          },
+          {
+            "id": "item-orange",
+            "label": "Quả Cam Ngọt",
+            "imageRef": "sample_sunny_fruit",
+            "group": "fruit"
+          },
+          {
+            "id": "item-star",
+            "label": "Ngôi Sao Mimi",
+            "imageRef": "sample_mimi_star",
+            "group": "sky"
+          }
+        ],
+        "correctItemId": "item-star",
+        "ruleExplanationVi": "Quả Táo Đỏ và Quả Cam Ngọt đều là trái cây, còn Ngôi Sao tỏa sáng trên bầu trời!"
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-encyc-lotus",
+      "version": "1.0.0",
+      "type": "encyclopedia",
+      "title": "Bách Khoa Toàn Thư: Bí Mật Lá Sen",
+      "topic": "Khoa học tự nhiên quanh bé",
+      "ageGroups": [
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "level": 2,
+      "language": "bilingual",
+      "learningGoal": "Mở rộng tri thức bách khoa khoa học theo phương pháp Glenn Doman Bits of Intelligence.",
+      "content": "Khám phá hiệu ứng lá sen giúp mặt lá luôn sạch sẽ và không thấm nước mưa.",
+      "parentGuide": "Mẹ đọc ngắn gọn từng sự thật thú vị trong 1 phút, không kiểm tra căng thẳng.",
+      "childGuide": "Bé có biết vì sao lá sen luôn sạch bong dù mọc trong bùn không nào?",
+      "imageRefs": [
+        "sample_lotus_garden"
+      ],
+      "audioRefs": [
+        "audio_sample_intro"
+      ],
+      "recommendedMinutes": 2,
+      "tags": [
+        "encyclopedia",
+        "science",
+        "glenn-doman"
+      ],
+      "payload": {
+        "categoryId": "science-nature",
+        "categoryVi": "Khoa học & Thiên nhiên",
+        "categoryEn": "Science & Nature",
+        "wordVi": "Hiệu ứng lá sen",
+        "wordEn": "Lotus Effect",
+        "factVi": "Bề mặt lá sen có hàng triệu gai siêu nhỏ khiến giọt nước lăn tròn và cuốn sạch bụi bẩn.",
+        "factEn": "Lotus leaves have microscopic bumps that make water droplets roll off and carry away dirt.",
+        "extendedFactsVi": [
+          "Hoa sen thường nở rộ vào buổi sáng sớm và khép nhẹ cánh vào chiều tối.",
+          "Hạt sen, ngó sen và lá sen đều được dùng làm những món ăn ngon bổ dưỡng."
+        ],
+        "illustrationKey": "sample_lotus_garden",
+        "palette": [
+          "#E0F7FA",
+          "#0E7490"
+        ]
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-offscreen-sensory-leaf",
+      "version": "1.0.0",
+      "type": "offscreen-activity",
+      "title": "Ngoài Màn Hình: Chạm Quả Tươi & Ngửi Hương Thơm",
+      "topic": "Hoạt động giác quan cùng mẹ",
+      "ageGroups": [
+        "baby",
+        "explorer",
+        "little-kids"
+      ],
+      "level": 1,
+      "language": "vi",
+      "learningGoal": "Phát triển xúc giác, khứu giác và gắn kết mẹ con hoàn toàn không cần màn hình.",
+      "content": "Mẹ cho bé cầm, chạm vỏ nhẵn của quả táo và vỏ sần nhẹ của quả cam thật trong bếp.",
+      "parentGuide": "Với bé 0–18 tháng, mẹ cất điện thoại sang một bên, đặt quả tươi đã rửa sạch vào tay bé dưới sự giám sát và mô tả dịu dàng.",
+      "childGuide": "Bé cùng mẹ chạm nhẹ, lăn quả tròn và ngửi hương thơm tự nhiên nhé!",
+      "imageRefs": [
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [],
+      "recommendedMinutes": 5,
+      "tags": [
+        "offscreen",
+        "baby-safe",
+        "sensory"
+      ],
+      "payload": {
+        "materialsNeeded": [
+          "1 quả táo đỏ đã rửa sạch",
+          "1 quả cam tươi",
+          "1 chiếc khăn mềm sạch"
+        ],
+        "stepsVi": [
+          "Mẹ ngồi đối diện bé, đặt quả táo và quả cam lên chiếc khăn mềm.",
+          "Cho bé sờ vỏ táo trơn nhẵn rồi sờ vỏ cam hơi sần, nói chậm: \"Nhẵn mịn — Sần sùi\".",
+          "Đưa quả cam lại gần để bé ngửi mùi tinh dầu thơm mát và mỉm cười giao tiếp bằng ánh mắt."
+        ],
+        "guidingQuestionVi": "Quả nào có vỏ trơn mịn, quả nào thơm mùi cam dịu nhẹ nhỉ?",
+        "safetyNoteVi": "Luôn có cha mẹ ngồi sát bên; chỉ cho bé cầm nguyên quả lớn sạch sẽ, không dùng mảnh nhỏ gây hóc.",
+        "skillFocus": "Xúc giác, khứu giác & ngôn ngữ đầu đời",
+        "illustrationKey": "sample_sunny_fruit"
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    },
+    {
+      "id": "mc-official-dailyplan-w1d1",
+      "version": "1.0.0",
+      "type": "daily-plan",
+      "title": "Giáo Án Mẫu 5 Phút: Buổi Sáng Khu Vườn",
+      "topic": "Thiên nhiên & Trái cây",
+      "ageGroups": [
+        "little-kids",
+        "smart-kids"
+      ],
+      "level": 1,
+      "language": "bilingual",
+      "learningGoal": "Hoàn thành chu trình 5 phút nhẹ nhàng: Flashcard -> Trí nhớ -> Toán trực quan -> Hoạt động thực tế.",
+      "content": "Giáo án mẫu chuẩn cho cha mẹ bận rộn: mở lên và cùng con học ngay trong 5 phút.",
+      "parentGuide": "Mẹ đi theo đúng 3 bước ngắn, kết thúc bằng lời khen ấm áp và 1 hoạt động chạm trái cây ngoài màn hình.",
+      "childGuide": "Hôm nay mẹ con mình cùng đi thăm khu vườn 5 phút siêu vui nhé!",
+      "imageRefs": [
+        "sample_lotus_garden",
+        "sample_sunny_fruit"
+      ],
+      "audioRefs": [
+        "audio_sample_intro"
+      ],
+      "recommendedMinutes": 5,
+      "tags": [
+        "daily-plan",
+        "5-min",
+        "starter"
+      ],
+      "payload": {
+        "week": 1,
+        "dayInWeek": 1,
+        "durationMinutes": 5,
+        "themeVi": "Khu Vườn Hoa Sen & Trái Cây",
+        "themeEn": "Lotus Garden & Fresh Fruits",
+        "steps": [
+          {
+            "order": 1,
+            "titleVi": "Chào buổi sáng & Thẻ Hoa Sen",
+            "kind": "flashcard",
+            "contentItemId": "mc-official-flashcard-lotus",
+            "moduleId": "encyclopedia-world",
+            "minutes": 1,
+            "parentSayVi": "Chào con yêu, hôm nay mình ngắm bông hoa sen thật xinh nhé!",
+            "parentDoVi": "Giơ thẻ Hoa Sen và đọc song ngữ cùng bé 2 lần."
+          },
+          {
+            "order": 2,
+            "titleVi": "Chụp ảnh trí nhớ Hồ Sen",
+            "kind": "photo-memory",
+            "contentItemId": "mc-official-photomem-garden",
+            "moduleId": "memory-island",
+            "minutes": 2,
+            "parentSayVi": "Mắt bé làm máy ảnh chụp bức tranh trong 6 giây nào!",
+            "parentDoVi": "Để bé quan sát thoải mái rồi cùng trả lời câu hỏi màu sắc."
+          },
+          {
+            "order": 3,
+            "titleVi": "Toán vui đếm táo (3 + 2)",
+            "kind": "visual-math",
+            "contentItemId": "mc-official-math-apples-add",
+            "moduleId": "math-kingdom",
+            "minutes": 2,
+            "parentSayVi": "Mẹ con mình cùng đếm xem giỏ có tất cả mấy quả táo nhé!",
+            "parentDoVi": "Cùng bé chạm đếm từng quả và khen bé khi hoàn thành."
+          }
+        ],
+        "offScreenSuggestionVi": "Cất màn hình và cho bé rửa tay, sờ vỏ 1 quả táo và 1 quả cam thật trong bếp."
+      },
+      "packId": "official-starter-v1",
+      "source": "published"
+    }
+  ]
+}

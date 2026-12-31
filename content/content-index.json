@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "app": "MINH CHÂU LITTLE GENIUS 360",
+  "updatedAt": "2026-04-01T00:00:00.000Z",
+  "packs": [
+    {
+      "packId": "official-starter-v1",
+      "name": "Thư Viện Khởi Đầu Chính Thức V1 — Khu Vườn Minh Châu",
+      "version": "1.0.0",
+      "description": "Gói học liệu xuất bản chính thức gồm trọn bộ 20 dạng bài học song ngữ, hình minh họa an toàn và âm thanh mẫu sẵn sàng học offline.",
+      "author": "Học viện Minh Châu",
+      "updatedAt": "2026-04-01T00:00:00.000Z",
+      "ageGroups": [
+        "baby",
+        "explorer",
+        "little-kids",
+        "smart-kids",
+        "little-genius",
+        "super-genius"
+      ],
+      "itemCount": 20,
+      "typesIncluded": [
+        "flashcard",
+        "vietnamese-reading",
+        "english-reading",
+        "phonics",
+        "bilingual-dialogue",
+        "story",
+        "mind-map",
+        "linking-memory",
+        "story-memory",
+        "peg-memory",
+        "photo-memory",
+        "mandala",
+        "memory-grid",
+        "image-training",
+        "auditory-memory",
+        "visual-math",
+        "logic-thinking",
+        "encyclopedia",
+        "offscreen-activity",
+        "daily-plan"
+      ],
+      "manifestUrl": "/content/packs/official-starter-v1/manifest.json",
+      "bundleJsonUrl": "/content/packs/official-starter-v1/bundle.json",
+      "zipUrl": "/content/packs/official-starter-v1/official-starter-v1.zip",
+      "sizeLabel": "59 KB"
+    }
+  ]
+}

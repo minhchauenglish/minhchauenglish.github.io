@@ -1,0 +1,56 @@
+{
+  "id": "mc-sample-audmem-garden-chain",
+  "version": "1.0.0",
+  "type": "auditory-memory",
+  "title": "Auditory Memory: Chuỗi 3 Từ Buổi Sáng",
+  "topic": "Trí nhớ thính giác",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Luyện khả năng lắng nghe chăm chú và ghi nhớ chính xác chuỗi 3 từ theo đúng thứ tự.",
+  "content": "Bé nghe lần lượt 3 từ: Hoa sen — Ngôi sao — Táo đỏ, sau đó chọn lại theo đúng thứ tự nghe được.",
+  "parentGuide": "Mẹ bấm phát chuỗi âm thanh một lần, giữ không gian yên tĩnh để bé tập trung lắng nghe.",
+  "childGuide": "Bé lắng tai nghe thật tinh rồi chọn đúng thứ tự 3 từ vừa nghe nhé!",
+  "imageRefs": [
+    "sample_lotus_garden",
+    "sample_mimi_star",
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [
+    "audio_sample_intro"
+  ],
+  "recommendedMinutes": 3,
+  "tags": [
+    "shichida",
+    "auditory-memory"
+  ],
+  "payload": {
+    "mode": "word-sequence",
+    "sequence": [
+      {
+        "label": "Hoa sen",
+        "spokenText": "Hoa sen",
+        "imageRef": "sample_lotus_garden"
+      },
+      {
+        "label": "Ngôi sao",
+        "spokenText": "Ngôi sao",
+        "imageRef": "sample_mimi_star"
+      },
+      {
+        "label": "Táo đỏ",
+        "spokenText": "Táo đỏ",
+        "imageRef": "sample_sunny_fruit"
+      }
+    ],
+    "distractors": [
+      "Chiếc dù",
+      "Quả bóng"
+    ],
+    "pauseMs": 850
+  }
+}

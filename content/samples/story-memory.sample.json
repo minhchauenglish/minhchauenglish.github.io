@@ -1,0 +1,49 @@
+{
+  "id": "mc-sample-storymem-butterfly",
+  "version": "1.0.0",
+  "type": "story-memory",
+  "title": "Story Memory: Sắp Xếp 3 Cảnh Khu Vườn",
+  "topic": "Trí nhớ trình tự câu chuyện",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Rèn trí nhớ chuỗi sự kiện và khả năng kể lại mạch chuyện theo đúng thứ tự thời gian.",
+  "content": "Bé quan sát 3 cảnh liên tiếp của buổi sáng rồi sắp xếp lại đúng trình tự từ đầu đến cuối.",
+  "parentGuide": "Mẹ đọc chú thích ở mỗi cảnh rồi nhấn bắt đầu sắp xếp để bé chọn cảnh 1, 2, 3.",
+  "childGuide": "Bé nhớ xem chuyện gì xảy ra trước, chuyện gì xảy ra sau nhé!",
+  "imageRefs": [
+    "sample_lotus_garden",
+    "sample_mimi_star",
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [],
+  "recommendedMinutes": 3,
+  "tags": [
+    "shichida",
+    "story-memory"
+  ],
+  "payload": {
+    "scenes": [
+      {
+        "order": 1,
+        "caption": "Mặt trời mọc chiếu sáng hồ hoa sen hồng.",
+        "imageRef": "sample_lotus_garden"
+      },
+      {
+        "order": 2,
+        "caption": "Ngôi sao vui vẻ chào buổi sáng trong vườn.",
+        "imageRef": "sample_mimi_star"
+      },
+      {
+        "order": 3,
+        "caption": "Giỏ táo đỏ và cam ngọt sẵn sàng cho bữa sáng.",
+        "imageRef": "sample_sunny_fruit"
+      }
+    ],
+    "recallPrompt": "Bé hãy chọn đúng thứ tự 3 cảnh buổi sáng từ lúc nắng lên đến bữa ăn nhé!"
+  }
+}

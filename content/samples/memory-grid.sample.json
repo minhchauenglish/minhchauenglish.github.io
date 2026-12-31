@@ -1,0 +1,54 @@
+{
+  "id": "mc-sample-grid-fruit-3x3",
+  "version": "1.0.0",
+  "type": "memory-grid",
+  "title": "Memory Grid 3x3: Tìm Kho Báu Khu Vườn",
+  "topic": "Trí nhớ không gian Shichida",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Rèn trí nhớ vị trí không gian trên lưới 3x3 với 3 ô mục tiêu thân thiện.",
+  "content": "Quan sát 3 ô có hình trong bảng 3x3 trong 5 giây rồi chạm lại đúng vị trí các ô đó.",
+  "parentGuide": "Mẹ khen ngợi khi bé nhớ đúng từng ô và cho phép xem lại nếu bé muốn thử lần nữa.",
+  "childGuide": "Bé nhớ vị trí 3 ô phát sáng rồi chạm mở kho báu nhé!",
+  "imageRefs": [
+    "sample_lotus_garden",
+    "sample_mimi_star",
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [],
+  "recommendedMinutes": 3,
+  "tags": [
+    "shichida",
+    "memory-grid"
+  ],
+  "payload": {
+    "gridSize": 3,
+    "revealSeconds": 5,
+    "cells": [
+      {
+        "index": 0,
+        "label": "Hoa Sen",
+        "imageRef": "sample_lotus_garden",
+        "color": "#FCE7F3"
+      },
+      {
+        "index": 4,
+        "label": "Ngôi Sao",
+        "imageRef": "sample_mimi_star",
+        "color": "#FEF3C7"
+      },
+      {
+        "index": 8,
+        "label": "Trái Cây",
+        "imageRef": "sample_sunny_fruit",
+        "color": "#ECFDF5"
+      }
+    ]
+  }
+}

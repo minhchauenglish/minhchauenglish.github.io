@@ -1,0 +1,67 @@
+{
+  "id": "mc-sample-dialogue-breakfast",
+  "version": "1.0.0",
+  "type": "bilingual-dialogue",
+  "title": "Hội Thoại Song Ngữ: Chia Sẻ Trái Cây",
+  "topic": "Giao tiếp hằng ngày cùng mẹ",
+  "ageGroups": [
+    "explorer",
+    "little-kids",
+    "smart-kids",
+    "little-genius"
+  ],
+  "level": 1,
+  "language": "bilingual",
+  "learningGoal": "Luyện mẫu câu giao tiếp tự nhiên khi ăn trái cây giữa mẹ và bé.",
+  "content": "Đoạn hội thoại 4 lượt ngắn giúp mẹ nói tiếng Anh cùng bé ngay trong bữa ăn nhẹ.",
+  "parentGuide": "Mẹ đóng vai Mom, bé đóng vai Child. Cả hai đổi vai sau khi nghe một lượt.",
+  "childGuide": "Bé nghe mẹ hỏi rồi trả lời thật vui bằng cả tiếng Anh và tiếng Việt nhé!",
+  "imageRefs": [
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [
+    "audio_sample_intro"
+  ],
+  "recommendedMinutes": 3,
+  "tags": [
+    "dialogue",
+    "bilingual",
+    "daily"
+  ],
+  "payload": {
+    "situation": "Morning fruit snack at the kitchen table",
+    "turns": [
+      {
+        "speaker": "mom",
+        "en": "Good morning, sweetheart! Would you like an apple or an orange?",
+        "vi": "Chào buổi sáng con yêu! Con muốn ăn táo hay cam nào?",
+        "audioRef": "audio_sample_intro"
+      },
+      {
+        "speaker": "child",
+        "en": "I would like a red apple, please!",
+        "vi": "Con muốn một quả táo đỏ ạ!"
+      },
+      {
+        "speaker": "mom",
+        "en": "Here you are. It is crunchy and sweet.",
+        "vi": "Của con đây. Quả táo giòn và ngọt lắm."
+      },
+      {
+        "speaker": "child",
+        "en": "Thank you, Mom! Let us share together.",
+        "vi": "Con cảm ơn mẹ! Mẹ con mình cùng ăn chung nhé."
+      }
+    ],
+    "keyPhrases": [
+      {
+        "en": "Would you like...?",
+        "vi": "Con có muốn... không?"
+      },
+      {
+        "en": "Thank you, Mom!",
+        "vi": "Con cảm ơn mẹ!"
+      }
+    ]
+  }
+}

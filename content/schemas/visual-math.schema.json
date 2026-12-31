@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minhchau-genius360.local/schemas/visual-math.schema.json",
+  "title": "Minh Chau Little Genius 360 — Visual Math Schema",
+  "description": "Toán trực quan mầm non (đếm, Dot Card, cộng/trừ/so sánh/tách gộp số).",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "type",
+    "title",
+    "topic",
+    "ageGroups",
+    "level",
+    "language",
+    "learningGoal",
+    "content",
+    "parentGuide",
+    "childGuide",
+    "imageRefs",
+    "audioRefs",
+    "recommendedMinutes",
+    "payload"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 120,
+      "pattern": "^[a-zA-Z0-9._-]+$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+(\\.\\d+)?$"
+    },
+    "type": {
+      "const": "visual-math"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "ageGroups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "baby",
+          "explorer",
+          "little-kids",
+          "smart-kids",
+          "little-genius",
+          "super-genius"
+        ]
+      }
+    },
+    "level": {
+      "type": "integer",
+      "enum": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "vi",
+        "en",
+        "bilingual"
+      ]
+    },
+    "learningGoal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parentGuide": {
+      "type": "string",
+      "minLength": 1
+    },
+    "childGuide": {
+      "type": "string",
+      "minLength": 1
+    },
+    "imageRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "audioRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "question",
+          "options",
+          "correctIndex"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "options": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "correctIndex": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "audioRef": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "recommendedMinutes": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 60
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "payload": {
+      "type": "object",
+      "required": [
+        "mathKind",
+        "leftValue",
+        "answer",
+        "objectLabel",
+        "choices",
+        "visualHintVi"
+      ],
+      "properties": {
+        "mathKind": {
+          "type": "string",
+          "enum": [
+            "counting",
+            "dot-subitize",
+            "addition",
+            "subtraction",
+            "comparison",
+            "number-bond"
+          ]
+        },
+        "leftValue": {
+          "type": "number",
+          "minimum": 0
+        },
+        "rightValue": {
+          "type": "number",
+          "minimum": 0
+        },
+        "operator": {
+          "type": "string",
+          "enum": [
+            "+",
+            "-",
+            "?",
+            "="
+          ]
+        },
+        "answer": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "objectLabel": {
+          "type": "string",
+          "minLength": 1
+        },
+        "objectImageRef": {
+          "type": "string"
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": [
+              "number",
+              "string"
+            ]
+          }
+        },
+        "visualHintVi": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

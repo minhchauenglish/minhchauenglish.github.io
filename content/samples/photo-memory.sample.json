@@ -1,0 +1,66 @@
+{
+  "id": "mc-sample-photomem-garden",
+  "version": "1.0.0",
+  "type": "photo-memory",
+  "title": "Photo Memory: Chụp Ảnh Hồ Hoa Sen",
+  "topic": "Trí nhớ chụp ảnh Shichida",
+  "ageGroups": [
+    "little-kids",
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 1,
+  "language": "vi",
+  "learningGoal": "Luyện khả năng chụp toàn cảnh bức tranh bằng mắt trong vài giây và nhớ lại chi tiết màu sắc, vị trí.",
+  "content": "Bé quan sát tranh Hồ Hoa Sen trong 6 giây, sau đó trả lời các chi tiết vừa nhìn thấy.",
+  "parentGuide": "Mẹ nhắc bé nhìn bao quát toàn bức tranh như một chiếc máy ảnh, không cần đếm căng thẳng.",
+  "childGuide": "Tách! Bé chụp bức tranh vào tâm trí trong 6 giây nhé!",
+  "imageRefs": [
+    "sample_lotus_garden"
+  ],
+  "audioRefs": [],
+  "recommendedMinutes": 3,
+  "tags": [
+    "shichida",
+    "photo-memory"
+  ],
+  "questions": [
+    {
+      "id": "q-photo-1",
+      "question": "Mặt trời màu vàng nằm ở góc nào của bức tranh?",
+      "options": [
+        "Góc trên bên phải",
+        "Góc dưới bên trái",
+        "Ở giữa hồ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mặt trời tròn màu vàng tỏa sáng ở góc trên bên phải bức tranh."
+    }
+  ],
+  "payload": {
+    "sceneImageRef": "sample_lotus_garden",
+    "sceneDescription": "Hồ nước xanh có một bông hoa sen hồng nở trên chiếc lá sen xanh và ông mặt trời vàng ở góc trên bên phải.",
+    "observationSeconds": 6,
+    "details": [
+      {
+        "label": "Bông hoa sen hồng",
+        "positionHint": "Chính giữa hồ",
+        "color": "Hồng",
+        "count": 1
+      },
+      {
+        "label": "Ông mặt trời",
+        "positionHint": "Góc trên bên phải",
+        "color": "Vàng",
+        "count": 1
+      },
+      {
+        "label": "Nhụy hoa",
+        "positionHint": "Giữa bông sen",
+        "color": "Vàng",
+        "count": 1
+      }
+    ]
+  }
+}

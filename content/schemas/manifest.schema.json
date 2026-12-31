@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minhchau-genius360.local/schemas/manifest.schema.json",
+  "title": "Minh Chau Little Genius 360 — Content Pack Manifest Schema",
+  "description": "Manifest mô tả một gói học liệu ZIP hoặc Published Pack.",
+  "type": "object",
+  "required": [
+    "packId",
+    "name",
+    "version",
+    "description"
+  ],
+  "properties": {
+    "packId": {
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[a-zA-Z0-9._-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+(\\.\\d+)?$"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 2
+    },
+    "author": {
+      "type": "string"
+    },
+    "createdAt": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "vi",
+        "en",
+        "bilingual"
+      ]
+    },
+    "ageGroups": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "baby",
+          "explorer",
+          "little-kids",
+          "smart-kids",
+          "little-genius",
+          "super-genius"
+        ]
+      }
+    },
+    "contentFiles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "assetBaseUrl": {
+      "type": "string"
+    }
+  }
+}

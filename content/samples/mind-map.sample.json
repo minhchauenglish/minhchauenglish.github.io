@@ -1,0 +1,88 @@
+{
+  "id": "mc-sample-mindmap-fruits",
+  "version": "1.0.0",
+  "type": "mind-map",
+  "title": "Sơ Đồ Tư Duy: Thế Giới Trái Cây",
+  "topic": "Tư duy phân loại & Từ vựng",
+  "ageGroups": [
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "level": 2,
+  "language": "bilingual",
+  "learningGoal": "Giúp bé hệ thống hóa kiến thức về trái cây theo màu sắc, hương vị và lợi ích sức khỏe.",
+  "content": "Sơ đồ tư duy 3 nhánh chính khám phá Màu sắc, Hương vị và Vitamin của trái cây tươi.",
+  "parentGuide": "Mẹ bấm mở từng nhánh, cùng bé đọc từ khóa và kể thêm 1 loại quả bé thích ở nhà.",
+  "childGuide": "Bé chạm vào từng nhánh màu sắc để khám phá bí mật của trái cây nhé!",
+  "imageRefs": [
+    "sample_sunny_fruit"
+  ],
+  "audioRefs": [],
+  "recommendedMinutes": 4,
+  "tags": [
+    "mind-map",
+    "fruits",
+    "thinking"
+  ],
+  "payload": {
+    "centralTopic": "Trái Cây Tươi (Fresh Fruits)",
+    "centralImageRef": "sample_sunny_fruit",
+    "branches": [
+      {
+        "id": "br-color",
+        "label": "Màu sắc rực rỡ",
+        "color": "#EF4444",
+        "note": "Mỗi màu trái cây mang một nhóm dưỡng chất riêng.",
+        "children": [
+          {
+            "id": "c-red",
+            "label": "Đỏ: Táo, Dâu tây",
+            "detail": "Tốt cho trái tim khỏe mạnh."
+          },
+          {
+            "id": "c-orange",
+            "label": "Cam: Cam, Xoài",
+            "detail": "Giúp đôi mắt sáng tinh anh."
+          }
+        ]
+      },
+      {
+        "id": "br-taste",
+        "label": "Hương vị tự nhiên",
+        "color": "#F59E0B",
+        "note": "Bé nhận biết vị ngọt, chua dịu và độ giòn.",
+        "children": [
+          {
+            "id": "c-sweet",
+            "label": "Ngọt giòn: Táo đỏ",
+            "detail": "Nhai giòn rụm rất vui tai."
+          },
+          {
+            "id": "c-juicy",
+            "label": "Mọng nước: Cam tươi",
+            "detail": "Vắt nước cam thơm mát."
+          }
+        ]
+      },
+      {
+        "id": "br-benefit",
+        "label": "Lợi ích cho bé",
+        "color": "#10B981",
+        "note": "Ăn trái cây mỗi ngày giúp bé cao lớn.",
+        "children": [
+          {
+            "id": "c-vitc",
+            "label": "Tăng sức đề kháng",
+            "detail": "Giàu Vitamin C tự nhiên."
+          },
+          {
+            "id": "c-energy",
+            "label": "Năng lượng vui chơi",
+            "detail": "Giúp bé tỉnh táo và vui vẻ."
+          }
+        ]
+      }
+    ]
+  }
+}

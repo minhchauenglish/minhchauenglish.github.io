@@ -1,0 +1,41 @@
+{
+  "packId": "official-starter-v1",
+  "name": "Thư Viện Khởi Đầu Chính Thức V1 — Khu Vườn Minh Châu",
+  "version": "1.0.0",
+  "description": "Gói học liệu xuất bản chính thức gồm trọn bộ 20 dạng bài học song ngữ, hình minh họa an toàn và âm thanh mẫu sẵn sàng học offline.",
+  "author": "Học viện Minh Châu",
+  "createdAt": "2026-04-01T00:00:00.000Z",
+  "schemaVersion": "1.0",
+  "language": "bilingual",
+  "ageGroups": [
+    "baby",
+    "explorer",
+    "little-kids",
+    "smart-kids",
+    "little-genius",
+    "super-genius"
+  ],
+  "contentFiles": [
+    "items/flashcard.json",
+    "items/vietnamese-reading.json",
+    "items/english-reading.json",
+    "items/phonics.json",
+    "items/bilingual-dialogue.json",
+    "items/story.json",
+    "items/mind-map.json",
+    "items/linking-memory.json",
+    "items/story-memory.json",
+    "items/peg-memory.json",
+    "items/photo-memory.json",
+    "items/mandala.json",
+    "items/memory-grid.json",
+    "items/image-training.json",
+    "items/auditory-memory.json",
+    "items/visual-math.json",
+    "items/logic-thinking.json",
+    "items/encyclopedia.json",
+    "items/offscreen-activity.json",
+    "items/daily-plan.json"
+  ],
+  "assetBaseUrl": "/content/packs/official-starter-v1"
+}
