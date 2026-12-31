@@ -23,7 +23,7 @@ async function read({lang,text,id}){
   const {output}=await session.run({
     input:new ort.Tensor('int64',BigInt64Array.from(ids,BigInt),[1,ids.length]),
     input_lengths:new ort.Tensor('int64',BigInt64Array.of(BigInt(ids.length)),[1]),
-    scales:new ort.Tensor('float32',Float32Array.of(.5,1.04,.333),[3])
+    scales:new ort.Tensor('float32',Float32Array.of(.5,lang==="vi" ? (text.trim().split(/\s+/).length <= 2 ? 1.75 : 1.3) : 1.18,.28),[3])
   });
   const pcm=output.data.slice();
   if(!pcm.length || !pcm.every(Number.isFinite)) throw Error('invalid audio');
